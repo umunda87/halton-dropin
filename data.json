@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:29:19.120Z",
+ "generatedAt": "2026-12-28T13:34:29.237Z",
  "source": "Town of Milton PerfectMind booking system",
  "ageBand": "8-13",
  "counts": {
@@ -136,7 +136,7 @@
      "location": "Sherwood Community Centre",
      "facility": "Pool - Play",
      "price": "$0.00 - $5.71",
-     "spots": "36 spots left",
+     "spots": "33 spots left",
      "kind": "swim",
      "sport": "Swimming",
      "adult": false,
@@ -1117,7 +1117,7 @@
      "location": "Milton Sports Centre",
      "facility": "Gymnasium",
      "price": "$0.00 - $6.53",
-     "spots": "",
+     "spots": "18 spots left",
      "kind": "sports",
      "sport": "Volleyball",
      "adult": false,
