@@ -13,7 +13,9 @@ on:
   workflow_dispatch:          # lets you refresh on demand from the Actions tab
   push:
     branches: [main]
-    paths: ['scrape.js', '.github/workflows/refresh.yml']
+    # index.html must be here too: a page-only change (styling, filters, copy)
+    # used to land in the repo without ever triggering a Pages deploy.
+    paths: ['scrape.js', 'index.html', '.github/workflows/refresh.yml']
 
 permissions:
   contents: write
