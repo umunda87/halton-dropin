@@ -2,9 +2,14 @@ name: Refresh schedule
 
 on:
   schedule:
-    # 11:10 UTC = 6:10 a.m. Eastern Standard Time, so the day's data is ready early.
-    # GitHub runs cron in UTC only, so this drifts to 7:10 a.m. during daylight time.
-    - cron: '10 11 * * *'
+    # GitHub deprioritises scheduled jobs on shared runners: the first week of runs
+    # fired 5-9 hours after an 11:10 UTC trigger, landing around midday Eastern.
+    # So aim well before the hour you actually want, and avoid :00, which is the
+    # busiest minute on the queue.
+    #
+    # 05:07 UTC = 12:07 a.m. EST. On time it runs just after midnight local; with
+    # the usual lateness it still lands in the early morning either way.
+    - cron: '7 5 * * *'
   workflow_dispatch:          # lets you refresh on demand from the Actions tab
   push:
     branches: [main]
