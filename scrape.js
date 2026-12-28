@@ -215,9 +215,10 @@ function ageBounds(r) {
   if (/adult leisure|adult only/i.test(n)) min = Math.max(min ?? 0, 18);
   return { min: min ?? null, max: max ?? null };
 }
-// Oakville and Burlington leave MinAge/MaxAge empty on most swims, so the age
-// filter alone cannot tell a family swim from adult aquafit. These are the adult
-// fitness and therapeutic programs that would otherwise slip through untagged.
+// Almost no swim in any of the three cities carries an age restriction (0% Milton,
+// 1% Oakville, 46% Burlington), so the age filter alone cannot tell a family swim
+// from adult aquafit. These are the adult fitness and therapeutic programs that
+// would otherwise slip through untagged.
 const ADULT_PROGRAM = /healing waters|water ?walking|aqua ?fit|water ?fit|aqua ?cise|endurance training|stronger together|masters|arthriti/i;
 const REAL_SWIM     = /length swim|leisure swim|combo swim|fun swim|family swim|public swim|sensory/i;
 function adultProgram(r) {

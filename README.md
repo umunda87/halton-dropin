@@ -40,14 +40,26 @@ from this site — it picks up a newer build, it does not re-scrape the cities.
 
 ## Known limitation: uneven age data
 
-Milton publishes an age restriction on nearly every session. Oakville and Burlington
-leave `MinAge`/`MaxAge` empty on most swims, so the age filter has far less to work
-with there and those sessions show as "All ages" — usually correct for a leisure or
-combo swim, but not a guarantee. Because the age fields alone cannot distinguish a
-family swim from adult aquafit, `adultProgram()` excludes the adult fitness and
-therapeutic programs by name (aquafit, water walking, Healing Waters, masters).
-Sessions that name both, such as "Length Swim & Healing Waters", are kept: the lanes
-are still open to everyone.
+The split is by activity, not by city. **Every drop-in sport in all three cities
+carries a real age restriction (100%), and almost no swim does** — 0% in Milton, 1%
+in Oakville, 46% in Burlington. Overall only 485 of 1,230 sessions (39%) have a bound
+that actually excludes anyone.
+
+`fitsKid()` is therefore deliberately permissive: a session is kept unless its
+published bounds prove an 8–13 year old cannot attend. A session with no bounds is
+kept, and on the page it passes every age filter. So picking "age 10" returns the
+sessions genuinely checked against age 10 *plus* every unbounded session — which is
+most of the swims.
+
+Those appear as "All ages". That is an inference from the program type (a municipal
+leisure or combo swim really is all-ages, subject to supervision ratios), not a
+published fact. Burlington muddies this further by reporting `0-110` instead of
+leaving the fields empty, which is the same thing said differently.
+
+Because the age fields alone cannot distinguish a family swim from adult aquafit,
+`adultProgram()` excludes the adult fitness and therapeutic programs by name
+(aquafit, water walking, Healing Waters, masters). Sessions that name both, such as
+"Length Swim & Healing Waters", are kept: the lanes are still open to everyone.
 
 ## Age handling
 
