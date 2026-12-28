@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <rect width="1200" height="1200" fill="#fbfbf9"/>
+  <g transform="translate(0,285)">
+    <rect x="0" y="0" width="1200" height="630" fill="#fbfbf9"/>
+    <rect x="0" y="0" width="1200" height="8" fill="#14181a"/>
+    <text x="84" y="214" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#14181a">City drop-in schedule</text>
+    <text x="84" y="286" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#5b6468">Kids&#8217; sports, swimming and skating &#8212; <tspan font-weight="600" fill="#14181a">made simple</tspan>.</text>
+    <g font-family="Helvetica, Arial, sans-serif" font-size="27" fill="#14181a">
+      <rect x="84"  y="350" width="196" height="62" rx="31" fill="#eef0ec"/>
+      <text x="182" y="390" text-anchor="middle">Milton</text>
+      <rect x="300" y="350" width="214" height="62" rx="31" fill="#eef0ec"/>
+      <text x="407" y="390" text-anchor="middle">Oakville</text>
+      <rect x="534" y="350" width="252" height="62" rx="31" fill="#eef0ec"/>
+      <text x="660" y="390" text-anchor="middle">Burlington</text>
+    </g>
+    <text x="84" y="508" font-family="Helvetica, Arial, sans-serif" font-size="29" fill="#5b6468">Filter by age, day and time. See live spots. Book in one tap.</text>
+    <text x="84" y="566" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#8b9499">Rebuilt every morning from each town&#8217;s booking system</text>
+  </g>
+</svg>

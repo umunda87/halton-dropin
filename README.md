@@ -78,6 +78,30 @@ A calendar returning zero is genuinely zero, not a query-shape mismatch: the
 registered calendars return the same `{classes: []}` envelope over a 6-month
 window as they do over 21 days.
 
+## Pages
+
+One build writes four pages from the same `index.html`:
+
+| URL | What it is |
+|---|---|
+| `/` | all three towns, city filter shown |
+| `/milton/` `/oakville/` `/burlington/` | one town, city filter removed |
+
+A city page is the same app with `var ONLY_CITY` baked in, its own title,
+description, canonical, `h1` and JSON-LD, rows baked for that town only, and
+`../data.json` as the data path. All four share one `data.json`.
+
+This exists for search: a single URL whose `h1` names no town cannot rank for
+"milton drop in swimming". Each town now has a page that does.
+
+`og.png` is the social preview card, built once from `og.svg` and committed,
+because the CI runner has no rasterizer. To redo it on a Mac:
+
+    qlmanage -t -s 1200 -o . og.svg && sips -c 630 1200 og.svg.png --out og.png
+
+The SVG canvas is square on purpose: `qlmanage` fits the long edge, so a
+1200x630 source renders scaled and clipped.
+
 ## Known limitation: uneven age data
 
 The split is by activity, not by city. **Every drop-in sport in all three cities

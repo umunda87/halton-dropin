@@ -414,12 +414,14 @@ function isoDateTime(date, clock) {
   return `${date}T${String(h).padStart(2, '0')}:${m[2]}:00${offset}`;
 }
 
-function bakedRows(out, days = 7) {
+function bakedRows(out, days = 7, cityKey = null) {
   const parts = [];
   for (const d of out.days.slice(0, days)) {
+    const sessions = cityKey ? d.sessions.filter(s => s.city === cityKey) : d.sessions;
+    if (!sessions.length) continue;
     parts.push(`<section class="day"><h2 class="dayhead">`
       + `<span class="dow">${esc(longDate(d.date))}</span></h2><ul class="rows">`);
-    for (const s of d.sessions) {
+    for (const s of sessions) {
       const bits = [s.adult ? 'adult plays' : '', s.gender, s.note].filter(Boolean).join(' \u00b7 ');
       const state = s.full ? 'Full' : s.closed ? 'Closed' : (s.spots || s.ageLabel);
       const url = bookUrlOf(out, s);
@@ -438,17 +440,36 @@ function bakedRows(out, days = 7) {
   return parts.join('\n');
 }
 
-function schemaBlock(out) {
+// "$0.00 - $5.71" -> an AggregateOffer; "No fee" -> a free Offer. Anything we
+// cannot parse gets no offers at all rather than an invented price.
+function offersOf(s) {
+  if (s.free || /^no fee$/i.test(s.price || '')) {
+    return { '@type': 'Offer', price: '0', priceCurrency: 'CAD',
+             availability: 'https://schema.org/InStock' };
+  }
+  const m = /\$([\d.]+)\s*-\s*\$([\d.]+)/.exec(s.price || '');
+  if (!m) return null;
+  return { '@type': 'AggregateOffer', lowPrice: m[1], highPrice: m[2], priceCurrency: 'CAD',
+           availability: s.full || s.closed ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock' };
+}
+
+function schemaBlock(out, cityKey = null) {
   const events = [];
   for (const d of out.days.slice(0, 14)) {
     for (const s of d.sessions) {
+      if (cityKey && s.city !== cityKey) continue;
       const start = isoDateTime(d.date, s.start);
       if (!start || events.length >= 150) continue;
       const cityName = cityNameOf(out, s);
+      // s.time is "09:00 am - 10:55 am"; the half after the dash is the end.
+      const endPart = (s.time || '').split('-')[1];
+      const end = endPart ? isoDateTime(d.date, endPart.trim()) : null;
+      const offers = offersOf(s);
       events.push({
         '@type': 'SportsEvent',
         name: `${s.name} \u2014 drop-in, ${cityName}`,
         startDate: start,
+        ...(end ? { endDate: end } : {}),
         eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
         eventStatus: 'https://schema.org/EventScheduled',
         location: {
@@ -458,6 +479,7 @@ function schemaBlock(out) {
         },
         organizer: { '@type': 'Organization', name: `${cityName} Parks and Recreation` },
         isAccessibleForFree: !!s.free,
+        ...(offers ? { offers } : {}),
         url: bookUrlOf(out, s) || SITE,
       });
     }
@@ -479,6 +501,26 @@ function schemaBlock(out) {
     ['How current is the schedule?',
      'It rebuilds automatically every morning from each city booking system. It is a convenience, not an authority, so confirm on the city site before travelling.'],
   ];
+  if (cityKey) {
+    const cn = (out.cities.find(c => c.key === cityKey) || {}).name || cityKey;
+    const url = `${SITE}${cityKey}/`;
+    return '<script type="application/ld+json">'
+      + JSON.stringify({ '@context': 'https://schema.org', '@graph': [
+          { '@type': 'WebPage', '@id': url + '#page', url,
+            name: `${cn} drop-in sports, swim and skate schedule for kids`,
+            description: `Every drop-in sport, swim and skate session for kids in ${cn}, Ontario, filtered by age, day and time.`,
+            inLanguage: 'en-CA', isPartOf: { '@id': SITE + '#site' },
+            about: { '@type': 'City', name: cn,
+                     address: { '@type': 'PostalAddress', addressLocality: cn,
+                                addressRegion: 'ON', addressCountry: 'CA' } } },
+          { '@type': 'ItemList', '@id': url + '#sessions',
+            name: `Upcoming ${cn} drop-in sessions for kids`,
+            numberOfItems: events.length,
+            itemListElement: events.map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: e })) },
+        ] }).replace(/</g, '\\u003c')
+      + '<\/script>';
+  }
+
   const graph = [
     { '@type': 'WebSite', '@id': SITE + '#site', url: SITE,
       name: 'Halton Drop-In Sports & Swim Schedule for Kids',
@@ -504,6 +546,42 @@ function swap(html, tag, body) {
   return html.replace(re, `<!-- BUILD:${tag} -->\n${body}\n<!-- /BUILD:${tag} -->`);
 }
 
+// One page per city, so each can rank for "<city> drop in swimming" instead of
+// all three competing through a single URL whose h1 names no city.
+function cityPage(html, out, city) {
+  const cn = city.name;
+  const url = `${SITE}${city.key}/`;
+  let h = html;
+  const set = (re, to, what) => {
+    if (!re.test(h)) throw new Error(`city page: could not set ${what} for ${city.key}`);
+    h = h.replace(re, to);
+  };
+  set(/<title>[^<]*<\/title>/,
+      `<title>${cn} Drop-In Sports, Swim &amp; Skate Schedule for Kids</title>`, 'title');
+  set(/(<meta name="description" content=")[^"]*(">)/,
+      `$1Every drop-in sport, swim and skate session for kids in ${cn}, Ontario. Filter by age, day and time, see live spots, and book in one tap.$2`, 'description');
+  set(/(<link rel="canonical" href=")[^"]*(">)/, `$1${url}$2`, 'canonical');
+  set(/(<meta property="og:url" content=")[^"]*(">)/, `$1${url}$2`, 'og:url');
+  set(/(<meta property="og:title" content=")[^"]*(">)/,
+      `$1${cn} Drop-In Schedule for Kids$2`, 'og:title');
+  set(/(<meta property="og:description" content=")[^"]*(">)/,
+      `$1Drop-in sports, swimming and skating for kids in ${cn}, filtered by age, with live spots and direct booking.$2`, 'og:description');
+  set(/(<meta name="twitter:title" content=")[^"]*(">)/,
+      `$1${cn} Drop-In Schedule for Kids$2`, 'twitter:title');
+  set(/(<meta name="twitter:description" content=")[^"]*(">)/,
+      `$1Drop-in sports, swimming and skating for kids in ${cn}, filtered by age.$2`, 'twitter:description');
+  set(/(<meta name="geo.placename" content=")[^"]*(">)/, `$1${cn}, Ontario$2`, 'geo.placename');
+  set(/<h1>[^<]*<\/h1>/, `<h1>${cn} drop-in schedule</h1>`, 'h1');
+  set(/(<p class="sub">)[\s\S]*?(<\/p>)/,
+      `$1Kids' sports, swimming and skating in ${cn} &mdash; <b>made simple</b>.$2`, 'sub');
+  // The app itself: pin it to this city, and reach the shared data one level up.
+  set(/var ONLY_CITY = null;/, `var ONLY_CITY = '${city.key}';`, 'ONLY_CITY');
+  set(/fetch\('data\.json'/, "fetch('../data.json'", 'data path');
+  h = swap(h, 'SCHEMA', schemaBlock(out, city.key));
+  h = swap(h, 'ROWS', bakedRows(out, 7, city.key));
+  return h;
+}
+
 function writeSite(out) {
   const fs = require('fs');
   const path = `${__dirname}/index.html`;
@@ -512,18 +590,27 @@ function writeSite(out) {
   html = swap(html, 'ROWS', bakedRows(out));
   fs.writeFileSync(path, html);
 
+  for (const city of out.cities) {
+    const dir = `${__dirname}/${city.key}`;
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(`${dir}/index.html`, cityPage(html, out, city));
+  }
+
   const today = out.generatedAt.slice(0, 10);
+  const url = (loc, pri) =>
+    `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${today}</lastmod>\n`
+    + `    <changefreq>daily</changefreq>\n    <priority>${pri}</priority>\n  </url>\n`;
   fs.writeFileSync(`${__dirname}/sitemap.xml`,
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + `  <url>\n    <loc>${SITE}</loc>\n    <lastmod>${today}</lastmod>\n`
-    + '    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n'
+    + url(SITE, '1.0')
+    + out.cities.map(c => url(`${SITE}${c.key}/`, '0.8')).join('')
     + '</urlset>\n');
 
   fs.writeFileSync(`${__dirname}/robots.txt`,
     `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 
-  console.error('baked index.html, sitemap.xml and robots.txt');
+  console.error(`baked index.html, ${out.cities.length} city pages, sitemap.xml and robots.txt`);
 }
 
 function toMin(t) {
