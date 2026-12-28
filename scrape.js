@@ -13,6 +13,7 @@ const CITIES = [
     calendars: [
       { key: 'sports', id: '609b9164-19cb-4055-83e7-cb43fa6cbda9', label: 'Drop-in Sports' },
       { key: 'swim',   id: 'ee623f9d-91e7-4cdf-a62a-27b7bf50bad0', label: 'Drop-in Swimming' },
+      { key: 'skate',  id: '2fc0bc8c-1356-4570-a4f4-7bb50468f502', label: 'Drop-in Hockey/Skating' },
     ],
   },
   {
@@ -23,6 +24,7 @@ const CITIES = [
       { key: 'sports', id: 'a329c8f4-5900-6638-d4a8-2831ac747306', label: 'Sports Drop-in' },
       { key: 'sports', id: 'cf064103-e96b-45f2-a48b-dd004801c021', label: 'Youth Drop-in' },
       { key: 'swim',   id: 'be3ea5f4-ef36-101d-d685-729ff55fe6b0', label: 'Recreational Swimming' },
+      { key: 'skate',  id: '332fd288-9a60-4b8f-9b7b-373c4e1bed5d', label: 'Recreational Skating and Shinny Hockey' },
     ],
   },
   {
@@ -32,6 +34,7 @@ const CITIES = [
     calendars: [
       { key: 'sports', id: '0a815e84-ce12-4164-877a-e0e09fb3d39a', label: 'Child, Youth and Family' },
       { key: 'swim',   id: '598fc12b-1445-4708-8de3-4a997690a6a3', label: 'Swimming and Aquatic Fitness' },
+      { key: 'skate',  id: '517e0420-1478-458e-8a6f-ad813e278ec0', label: 'Skating and Recreational Hockey' },
     ],
   },
 ];
@@ -193,7 +196,8 @@ const SPORTS = [
   [/pickleball/i, 'Pickleball'], [/table tennis/i, 'Table tennis'], [/soccer/i, 'Soccer'],
   [/floor hockey/i, 'Floor hockey'], [/disc golf/i, 'Disc golf'],
   // Oakville and Burlington use their own wording for these.
-  [/shinny|stick\s*(?:&|and)\s*puck|hockey/i, 'Hockey'], [/skat/i, 'Skating'],
+  // "Stick 'N Puck", "Stick & Puck" and "Stick and Puck" are all the same thing.
+  [/shinny|stick.{0,6}puck|hockey/i, 'Hockey'], [/skat/i, 'Skating'],
   [/open gym|gymnasium|gym time/i, 'Open gym'], [/walking|track/i, 'Indoor walking'],
   [/climb/i, 'Climbing'], [/dodgeball/i, 'Dodgeball'], [/cricket/i, 'Cricket'],
 ];
@@ -212,7 +216,10 @@ function ageBounds(r) {
   else if ((m = /\((\d{1,2})\s*-\s*(\d{1,2})\s*years?\)/i.exec(n))) {
     min = Math.max(min ?? 0, Number(m[1])); max = Math.min(max ?? 99, Number(m[2]));
   } else if ((m = /\((\d{1,2})\+\s*years?\)/i.exec(n))) min = Math.max(min ?? 0, Number(m[1]));
-  if (/adult leisure|adult only/i.test(n)) min = Math.max(min ?? 0, 18);
+  // "Adult Shinny" and friends rarely carry a MinAge. Anchored so that
+  // "Basketball (12 & under with Adult)" is not caught by it.
+  if (/adult leisure|adult only|^adult\b|\badult (shinny|skate|skating|hockey)\b/i.test(n))
+    min = Math.max(min ?? 0, 18);
   return { min: min ?? null, max: max ?? null };
 }
 // Almost no swim in any of the three cities carries an age restriction (0% Milton,
