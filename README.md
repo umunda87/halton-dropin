@@ -38,6 +38,46 @@ blocked from reading the response. The scrape therefore has to happen server-sid
 which is what the Action is for. The page's **Refresh** button re-fetches `data.json`
 from this site — it picks up a newer build, it does not re-scrape the cities.
 
+## Which calendars are pulled, and which are not
+
+Each city splits its programs across many calendars. All 36 were audited on
+2026-12-28; the list of every calendar per city comes from:
+
+    POST {origin}/{org}/{path}/BookMe4V2/GetCategoriesDataV2?embed=False
+    body: widgetId={widget}
+
+**Pulled (12).** Sports, swimming and skating for each city, plus Oakville's
+Youth Drop-in and two seasonal calendars described below.
+
+**Deliberately excluded**, with the reason, so this does not get re-checked
+from scratch:
+
+| City | Calendar | Why not |
+|---|---|---|
+| Milton | Drop-in 55+ | 55+ only |
+| Milton | Drop-in Aquafit | 14+, adult aquafit |
+| Milton | Drop-in Fitness | 14+, adult fitness classes |
+| Milton | Drop-in Equipment Lending | not sessions |
+| Milton | 10 × Registered | registered courses, not drop-in |
+| Oakville | Fitness Drop-in | 14+ |
+| Oakville | Seniors Services | 50+ |
+| Oakville | Preschool Drop-in | ages 0–5, below this page's band |
+| Oakville | Culture Drop-in | 18+ woodworking and ceramics |
+| Oakville | Court Bookings | squash/racquetball court *rentals*, not drop-in play |
+| Oakville | Oakville Museum | guided tours, not physical activity |
+| Burlington | Drop-in / Adult | 19+ and 55+ |
+| Burlington | 11 × other groups | registered programs, empty year-round here |
+
+**Seasonal, and why they are in the config while empty.** Oakville's
+Super Playgrounds and Family Day are kid drop-in programs that are empty for
+most of the year and fill without warning. They are pulled so that nothing is
+silently missed when they do. An empty calendar costs two requests and adds
+nothing to `data.json`.
+
+A calendar returning zero is genuinely zero, not a query-shape mismatch: the
+registered calendars return the same `{classes: []}` envelope over a 6-month
+window as they do over 21 days.
+
 ## Known limitation: uneven age data
 
 The split is by activity, not by city. **Every drop-in sport in all three cities

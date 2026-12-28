@@ -25,6 +25,10 @@ const CITIES = [
       { key: 'sports', id: 'cf064103-e96b-45f2-a48b-dd004801c021', label: 'Youth Drop-in' },
       { key: 'swim',   id: 'be3ea5f4-ef36-101d-d685-729ff55fe6b0', label: 'Recreational Swimming' },
       { key: 'skate',  id: '332fd288-9a60-4b8f-9b7b-373c4e1bed5d', label: 'Recreational Skating and Shinny Hockey' },
+      // Seasonal kid drop-ins. Empty most of the year, which is exactly why they
+      // are listed here: they fill without warning and would otherwise be missed.
+      { key: 'other',  id: 'd77f2e55-b3eb-46e4-b414-c2619441cd5b', label: 'Super Playgrounds' },
+      { key: 'other',  id: '2a8f7a83-a657-4d76-a62c-17040a53918b', label: 'Family Day' },
     ],
   },
   {
