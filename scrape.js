@@ -451,15 +451,22 @@ function schemaBlock(out) {
       });
     }
   }
+  // Keep these in step with the visible FAQ in index.html: Google treats a
+  // mismatch between marked-up and on-page answers as a reason to drop the rich
+  // result, and it is a fair rule — the markup should be what the reader sees.
   const faq = [
     ['What drop-in sports can kids do in Milton, Oakville and Burlington?',
-     'All three municipalities run drop-in basketball, volleyball, badminton, table tennis, pickleball and indoor soccer, plus drop-in swimming. Sessions are split by age, typically 12 and under with an adult, 13-17 years, Family and 18+.'],
-    ['Do I have to register in advance for a drop-in program?',
-     'Pre-registration is recommended everywhere and required for some sessions. Milton and Burlington open booking about seven days ahead; Oakville residents can book up to eight days ahead. Popular slots fill, so booking ahead is safer than showing up.'],
-    ['How much does drop-in cost?',
-     'Fees vary by municipality, age and residency, and some sessions are free. Milton drop-ins run up to about $6.53 and Oakville charges about $4.31 plus tax for non-members. Check the booking page for the exact fee.'],
-    ['Can a parent drop their child off at a drop-in session?',
-     'Usually only for the 13-17 sessions. Any session labelled for 12 and under or Family requires an adult to register and actively play alongside the child.'],
+     'All three municipalities run drop-in basketball, volleyball, badminton, table tennis, pickleball and indoor soccer, plus drop-in swimming. Oakville adds skating and climbing; Burlington runs open family gym and youth nights. Sessions are split by age, typically 12 and under with an adult, 13-17, Family, and 18+, so what a child can join depends on their exact age.'],
+    ['Do I have to book a drop-in session ahead?',
+     'It is recommended everywhere and required for some sessions. Milton and Burlington open booking about seven days ahead; Oakville lets residents book eight days ahead and non-residents seven. Popular slots fill, so booking beats showing up.'],
+    ['How much does a drop-in session cost?',
+     'It varies by city, age and residency, and many sessions are free. Milton runs up to about $6.53 and its swims about $5.71. Oakville charges about $4.31 plus tax for a child, and under-2s are free. Burlington prices by session. Memberships cover drop-ins instead of paying each visit.'],
+    ['Can I drop my child off and leave?',
+     'Generally only for 13-17 sessions. Anything labelled 12 and under or Family needs an adult registered and playing. For swims each city sets its own supervision ratios by age and swimming ability, so check the session page.'],
+    ['Why do so many drop-in swims have no age listed?',
+     'The cities do not publish an age restriction on them. Every drop-in sport in all three carries one, but almost no swim does: none in Milton, about one percent in Oakville, just under half in Burlington. Those are tagged Not specified rather than guessed at.'],
+    ['How current is the schedule?',
+     'It rebuilds automatically every morning from each city booking system. It is a convenience, not an authority, so confirm on the city site before travelling.'],
   ];
   const graph = [
     { '@type': 'WebSite', '@id': SITE + '#site', url: SITE,
