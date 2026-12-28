@@ -104,6 +104,11 @@ The SVG canvas is square on purpose: `qlmanage` fits the long edge, so a
 
 ## Moving to a custom domain
 
+The domain is **sportsdropin.ca**, chosen to be region-neutral so that Peel,
+York and Durham can be added to the same site later rather than each getting
+their own. City pages stay at the top level (`/milton/`, `/brampton/`) because
+the city is what people search; region hubs (`/halton/`, `/peel/`) group them.
+
 The build takes its base URL from the `CNAME` file, falling back to the GitHub
 Pages URL when there is none. Everything downstream follows: canonical,
 `og:url`, `og:image`, the JSON-LD `@id`s, the town nav, `sitemap.xml` and
@@ -112,19 +117,19 @@ so no hand-editing of `index.html` is needed.
 
 To switch, once the domain is registered:
 
-    echo yourdomain.ca > CNAME && node scrape.js
+    echo sportsdropin.ca > CNAME && node scrape.js
 
 **GitHub ignores this file.** Because this repo publishes through a custom
 Actions workflow rather than from a branch, GitHub Pages does not read `CNAME`;
 the domain must also be set on the repository's Pages settings:
 
-    gh api -X PUT repos/umunda87/halton-dropin/pages -f cname=yourdomain.ca
+    gh api -X PUT repos/umunda87/halton-dropin/pages -f cname=sportsdropin.ca
 
 Set that only after DNS resolves, or the call is rejected.
 
 ### DNS records
 
-From GitHub's docs, for an apex domain (`yourdomain.ca`):
+From GitHub's docs, for an apex domain (`sportsdropin.ca`):
 
 | Type | Name | Value |
 |---|---|---|
@@ -147,7 +152,7 @@ A records alongside the AAAA records. Avoid wildcard records. DNS can take up to
 
 1. Register the domain.
 2. Add the DNS records above.
-3. Wait for `dig yourdomain.ca +short` to return the GitHub IPs.
+3. Wait for `dig sportsdropin.ca +short` to return the GitHub IPs.
 4. Set the Pages cname (command above).
 5. Write `CNAME`, rebuild, commit, push.
 6. Turn on Enforce HTTPS once GitHub offers it.
