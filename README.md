@@ -102,6 +102,60 @@ because the CI runner has no rasterizer. To redo it on a Mac:
 The SVG canvas is square on purpose: `qlmanage` fits the long edge, so a
 1200x630 source renders scaled and clipped.
 
+## Moving to a custom domain
+
+The build takes its base URL from the `CNAME` file, falling back to the GitHub
+Pages URL when there is none. Everything downstream follows: canonical,
+`og:url`, `og:image`, the JSON-LD `@id`s, the town nav, `sitemap.xml` and
+`robots.txt`. `retarget()` rewrites whatever base the page was last built with,
+so no hand-editing of `index.html` is needed.
+
+To switch, once the domain is registered:
+
+    echo yourdomain.ca > CNAME && node scrape.js
+
+**GitHub ignores this file.** Because this repo publishes through a custom
+Actions workflow rather than from a branch, GitHub Pages does not read `CNAME`;
+the domain must also be set on the repository's Pages settings:
+
+    gh api -X PUT repos/umunda87/halton-dropin/pages -f cname=yourdomain.ca
+
+Set that only after DNS resolves, or the call is rejected.
+
+### DNS records
+
+From GitHub's docs, for an apex domain (`yourdomain.ca`):
+
+| Type | Name | Value |
+|---|---|---|
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| AAAA | `@` | `2606:50c0:8000::153` |
+| AAAA | `@` | `2606:50c0:8001::153` |
+| AAAA | `@` | `2606:50c0:8002::153` |
+| AAAA | `@` | `2606:50c0:8003::153` |
+| CNAME | `www` | `umunda87.github.io` |
+
+GitHub recommends apex plus `www` and redirects one to the other automatically.
+The `www` CNAME points at `umunda87.github.io` with no repository name. Keep the
+A records alongside the AAAA records. Avoid wildcard records. DNS can take up to
+24 hours, and "Enforce HTTPS" may not be selectable for the first 24 hours.
+
+### Order of operations
+
+1. Register the domain.
+2. Add the DNS records above.
+3. Wait for `dig yourdomain.ca +short` to return the GitHub IPs.
+4. Set the Pages cname (command above).
+5. Write `CNAME`, rebuild, commit, push.
+6. Turn on Enforce HTTPS once GitHub offers it.
+
+Note that `umunda87.github.io/milton-dropin-schedule/` does **not** redirect
+after the rename: GitHub Pages returns 404 for a renamed project's old path.
+Expect the same if this moves again.
+
 ## Known limitation: uneven age data
 
 The split is by activity, not by city. **Every drop-in sport in all three cities

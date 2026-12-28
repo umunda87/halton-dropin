@@ -381,7 +381,18 @@ function genderOnly(r) {
    JSON-LD block straight into index.html, between marker comments. The script
    replaces the baked rows on load; crawlers and no-JS visitors keep them.     */
 
-const SITE = 'https://umunda87.github.io/halton-dropin/';
+// Where this site lives. Put a domain in the CNAME file and everything
+// downstream follows: canonical, og:url, og:image, the JSON-LD @ids, the town
+// nav, sitemap and robots. Note that because we publish through a custom
+// Actions workflow, GitHub itself IGNORES the CNAME file; the domain must also
+// be set on the repo's Pages settings. The file is this build's config.
+const SITE = (() => {
+  try {
+    const d = require('fs').readFileSync(`${__dirname}/CNAME`, 'utf8').trim();
+    if (d) return `https://${d.replace(/^https?:\/\//, '').replace(/\/$/, '')}/`;
+  } catch (e) { /* no CNAME: fall back to the GitHub Pages URL */ }
+  return 'https://umunda87.github.io/halton-dropin/';
+})();
 
 // Rebuild a session's booking URL from the envelope's calendar templates. The
 // page does exactly the same thing; keep the two in step.
@@ -582,10 +593,22 @@ function cityPage(html, out, city) {
   return h;
 }
 
+// The page's absolute URLs are whatever the last build wrote. Discover that
+// base from its own canonical and swap every occurrence for the current SITE,
+// so moving domains is one edit to CNAME rather than a hunt through the HTML.
+function retarget(html) {
+  const m = html.match(/<link rel="canonical" href="(https?:\/\/[^"]+\/)"/);
+  if (!m) throw new Error('index.html has no canonical link to retarget from');
+  const current = m[1];
+  if (current === SITE) return html;
+  console.error(`retargeting ${current} -> ${SITE}`);
+  return html.split(current).join(SITE);
+}
+
 function writeSite(out) {
   const fs = require('fs');
   const path = `${__dirname}/index.html`;
-  let html = fs.readFileSync(path, 'utf8');
+  let html = retarget(fs.readFileSync(path, 'utf8'));
   html = swap(html, 'SCHEMA', schemaBlock(out));
   html = swap(html, 'ROWS', bakedRows(out));
   fs.writeFileSync(path, html);
