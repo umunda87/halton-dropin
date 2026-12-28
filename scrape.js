@@ -289,6 +289,9 @@ function genderOnly(r) {
     // and this file is fetched by every visitor.
     .map(r => {
       const b = ageBounds(r);
+      // The city never restricted this one. Blank fields and Burlington's 0-110
+      // both mean the same thing: nobody is excluded, so nothing was really said.
+      const ageOpen = (b.min === null || b.min <= 2) && (b.max === null || b.max >= 99);
       return {
         city: r.city,
         date: r.date,
@@ -309,11 +312,12 @@ function genderOnly(r) {
         holiday: /holiday addition/i.test(r.name),
         ageMin: b.min,
         ageMax: b.max,
-        ageLabel: (b.min === null || b.min <= 2) && (b.max === null || b.max >= 99) ? 'All ages'
+        ageOpen,
+        ageLabel: ageOpen ? 'Not specified'
                 : b.min !== null && b.max !== null ? `${b.min}–${b.max}`
                 : b.max !== null ? `${b.max} & under`
                 : b.min !== null ? `${b.min}+`
-                : 'All ages',
+                : 'Not specified',
         // "Full" means the session is booked out; "Closed" means booking has shut
         // (normally because the session has already started). They read differently.
         full: /^full$/i.test(r.spots),
