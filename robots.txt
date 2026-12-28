@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umunda87.github.io/milton-dropin-schedule/sitemap.xml

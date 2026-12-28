@@ -107,6 +107,8 @@ async function pull(cal) {
         fresh++;
         seen.set(k, {
           id: c.CourseIdTrimmed || c.CourseId || '',
+          eventId: c.EventId || '',
+          calendarId: cal.id,
           date: iso,
           name: (c.EventName || '').trim(),
           start: c.FormattedStartTime || '',
@@ -227,6 +229,12 @@ function genderOnly(r) {
       return {
         id: r.id,
         date: r.date,
+        // Deep link straight to this session's booking page, date already selected.
+        bookUrl: r.eventId
+          ? `${ORIGIN}/23453/Clients/BookMe4LandingPages/Class`
+            + `?calendarId=${r.calendarId}&widgetId=${WIDGET}&embed=False`
+            + `&classId=${r.eventId}&occurrenceDate=${r.date.replace(/-/g, '')}`
+          : '',
         name: tidy(r.name),
         time: r.time,
         start: r.start,
@@ -272,7 +280,139 @@ function genderOnly(r) {
   const fs = require('fs');
   fs.writeFileSync(`${__dirname}/data.json`, JSON.stringify(out, null, 1));
   console.error(`wrote data.json: ${kept.length} kid-eligible of ${all.length} across ${out.counts.days} days`);
+
+  writeSite(out);
 })();
+
+/* ---- static output for crawlers ---------------------------------------
+   The page renders from data.json in the browser, which search engines index
+   unreliably. So at build time we also bake the next week of sessions and a
+   JSON-LD block straight into index.html, between marker comments. The script
+   replaces the baked rows on load; crawlers and no-JS visitors keep them.     */
+
+const SITE = 'https://umunda87.github.io/milton-dropin-schedule/';
+
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function longDate(iso) {
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-CA',
+    { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
+}
+// "03:45 pm" on 2026-12-28 -> 2026-12-28T15:45:00-05:00
+function isoDateTime(date, clock) {
+  const m = /^(\d{1,2}):(\d{2})\s*(am|pm)$/i.exec((clock || '').trim());
+  if (!m) return null;
+  let h = Number(m[1]) % 12;
+  if (/pm/i.test(m[3])) h += 12;
+  const month = Number(date.slice(5, 7));
+  const offset = month >= 4 && month <= 10 ? '-04:00' : '-05:00';   // rough EDT/EST
+  return `${date}T${String(h).padStart(2, '0')}:${m[2]}:00${offset}`;
+}
+
+function bakedRows(out, days = 7) {
+  const parts = [];
+  for (const d of out.days.slice(0, days)) {
+    parts.push(`<section class="day"><h2 class="dayhead">`
+      + `<span class="dow">${esc(longDate(d.date))}</span></h2><ul class="rows">`);
+    for (const s of d.sessions) {
+      const bits = [s.adult ? 'adult plays' : '', s.gender, s.note].filter(Boolean).join(' \u00b7 ');
+      const state = s.full ? 'Full' : s.closed ? 'Closed' : (s.spots || s.ageLabel);
+      parts.push(
+        `<li><span class="t">${esc(s.time)}</span>`
+        + `<span class="n">${esc(s.name)}`
+        + `<span class="where">${esc(s.location)}${s.facility ? ' \u00b7 ' + esc(s.facility) : ''} \u00b7 ${esc(s.ageLabel)}</span>`
+        + (bits ? `<span class="note">${esc(bits)}</span>` : '')
+        + `</span><span class="tag">${esc(state)}</span>`
+        + (s.bookUrl ? `<a class="book" href="${esc(s.bookUrl)}" rel="noopener">Book</a>` : '')
+        + `</li>`);
+    }
+    parts.push('</ul></section>');
+  }
+  return parts.join('\n');
+}
+
+function schemaBlock(out) {
+  const events = [];
+  for (const d of out.days.slice(0, 14)) {
+    for (const s of d.sessions) {
+      const start = isoDateTime(d.date, s.start);
+      if (!start || events.length >= 150) continue;
+      events.push({
+        '@type': 'SportsEvent',
+        name: `${s.name} \u2014 drop-in, Milton`,
+        startDate: start,
+        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+        eventStatus: 'https://schema.org/EventScheduled',
+        location: {
+          '@type': 'Place',
+          name: s.location,
+          address: { '@type': 'PostalAddress', addressLocality: 'Milton', addressRegion: 'ON', addressCountry: 'CA' },
+        },
+        organizer: { '@type': 'Organization', name: 'Town of Milton', url: 'https://www.milton.ca/' },
+        isAccessibleForFree: !!s.free,
+        url: s.bookUrl || SITE,
+      });
+    }
+  }
+  const faq = [
+    ['What drop-in sports can kids do in Milton?',
+     'The Town of Milton runs drop-in basketball, volleyball, badminton, table tennis, pickleball and indoor soccer, plus drop-in swimming at three pools. Sessions are split into 12 & under with an adult, 13-17 years, Family and 18+.'],
+    ['Do I have to register in advance for Milton drop-in programs?',
+     'Pre-registration is recommended for everything and required for a few sessions. Popular slots fill, so booking ahead is safer than showing up.'],
+    ['How much does drop-in cost in Milton?',
+     'Fees range from free to about $6.53 depending on age and Milton residency. Youth 13-17 sessions cost less and drop-in swims are about $5.71.'],
+    ['Can a parent drop their child off at a Milton drop-in session?',
+     'Only for the 13-17 sessions. Every 12 & under and Family session requires an adult to register and actively play alongside the child.'],
+  ];
+  const graph = [
+    { '@type': 'WebSite', '@id': SITE + '#site', url: SITE,
+      name: 'Milton Drop-In Sports & Swim Schedule for Kids',
+      description: "Town of Milton drop-in sports and swimming filtered by a child's age, with live spot counts and direct booking links.",
+      inLanguage: 'en-CA' },
+    { '@type': 'FAQPage', '@id': SITE + '#faq',
+      mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    { '@type': 'ItemList', '@id': SITE + '#sessions',
+      name: 'Upcoming Milton drop-in sessions for kids',
+      numberOfItems: events.length,
+      itemListElement: events.map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: e })) },
+  ];
+  return '<script type="application/ld+json">'
+    + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })
+        .replace(/</g, '\\u003c')
+    + '<\/script>';
+}
+
+function swap(html, tag, body) {
+  const re = new RegExp(`<!-- BUILD:${tag} -->[\\s\\S]*?<!-- /BUILD:${tag} -->`);
+  if (!re.test(html)) throw new Error(`index.html is missing the BUILD:${tag} markers`);
+  return html.replace(re, `<!-- BUILD:${tag} -->\n${body}\n<!-- /BUILD:${tag} -->`);
+}
+
+function writeSite(out) {
+  const fs = require('fs');
+  const path = `${__dirname}/index.html`;
+  let html = fs.readFileSync(path, 'utf8');
+  html = swap(html, 'SCHEMA', schemaBlock(out));
+  html = swap(html, 'ROWS', bakedRows(out));
+  fs.writeFileSync(path, html);
+
+  const today = out.generatedAt.slice(0, 10);
+  fs.writeFileSync(`${__dirname}/sitemap.xml`,
+    '<?xml version="1.0" encoding="UTF-8"?>\n'
+    + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + `  <url>\n    <loc>${SITE}</loc>\n    <lastmod>${today}</lastmod>\n`
+    + '    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n'
+    + '</urlset>\n');
+
+  fs.writeFileSync(`${__dirname}/robots.txt`,
+    `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+
+  console.error('baked index.html, sitemap.xml and robots.txt');
+}
 
 function toMin(t) {
   const m = /^(\d{1,2}):(\d{2})\s*(AM|PM)$/i.exec((t || '').trim());

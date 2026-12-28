@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:34:29.237Z",
+ "generatedAt": "2026-12-28T13:39:16.388Z",
  "source": "Town of Milton PerfectMind booking system",
  "ageBand": "8-13",
  "counts": {
@@ -15,6 +15,7 @@
     {
      "id": "148060",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=42eb2646-b06c-5cd0-b0f8-6acd4abf60e7&occurrenceDate=20261228",
      "name": "SCC - Length Swim",
      "time": "08:00 am - 08:55 am",
      "start": "08:00 AM",
@@ -38,6 +39,7 @@
     {
      "id": "143023",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=70cb81e6-0bc0-1c1b-4732-c69abdaeef5f&occurrenceDate=20261228",
      "name": "MSC - Length Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -61,6 +63,7 @@
     {
      "id": "143037",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=7d4fc78f-a5ef-70a5-2c63-4fac73ee4475&occurrenceDate=20261228",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -84,6 +87,7 @@
     {
      "id": "143038",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=27ea87f9-2027-ab4b-c3bd-f2f2c611aecb&occurrenceDate=20261228",
      "name": "MSC - Play Pool Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -107,6 +111,7 @@
     {
      "id": "145951",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4285cf98-ce29-bf03-374c-33ec8c2c7aba&occurrenceDate=20261228",
      "name": "SCC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -130,13 +135,14 @@
     {
      "id": "145952",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=092c0b9b-e2ce-e6e4-7c20-aa9d2e91a002&occurrenceDate=20261228",
      "name": "SCC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
      "location": "Sherwood Community Centre",
      "facility": "Pool - Play",
      "price": "$0.00 - $5.71",
-     "spots": "33 spots left",
+     "spots": "36 spots left",
      "kind": "swim",
      "sport": "Swimming",
      "adult": false,
@@ -153,6 +159,7 @@
     {
      "id": "134568",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4bd6da12-0fde-4b2b-4116-403b054aa986&occurrenceDate=20261228",
      "name": "Basketball (13 - 17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -176,6 +183,7 @@
     {
      "id": "134520",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8acd3ab5-4ec6-b699-d341-004e62bc2f2d&occurrenceDate=20261228",
      "name": "Pickleball (Family)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -199,13 +207,14 @@
     {
      "id": "142367",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=2d7dab23-dbf3-9763-7d95-519c860e738b&occurrenceDate=20261228",
      "name": "Volleyball (Family)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
      "location": "Mattamy National Cycling Centre",
      "facility": "Gymnasium #1",
      "price": "$0.00 - $6.53",
-     "spots": "14 spots left",
+     "spots": "12 spots left",
      "kind": "sports",
      "sport": "Volleyball",
      "adult": true,
@@ -222,6 +231,7 @@
     {
      "id": "141883",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a0a4b73b-426f-f338-404b-d6209eedffbe&occurrenceDate=20261228",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -245,6 +255,7 @@
     {
      "id": "145899",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b841bf2e-294c-26b6-5639-bccbedd292a8&occurrenceDate=20261228",
      "name": "Volleyball (Youth & Adult)",
      "time": "05:30 pm - 07:00 pm",
      "start": "05:30 PM",
@@ -268,6 +279,7 @@
     {
      "id": "145901",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d666a61c-30c8-bd5b-e02c-890300423881&occurrenceDate=20261228",
      "name": "Badminton (Family)",
      "time": "05:45 pm - 07:30 pm",
      "start": "05:45 PM",
@@ -291,13 +303,14 @@
     {
      "id": "148620",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=2191c4b7-2246-9309-3431-acf194a33b59&occurrenceDate=20261228",
      "name": "MSC - Play Pool Swim",
      "time": "06:00 pm - 06:55 pm",
      "start": "06:00 PM",
      "location": "Milton Sports Centre",
      "facility": "Pool - Play",
      "price": "$0.00 - $5.71",
-     "spots": "51 spots left",
+     "spots": "50 spots left",
      "kind": "swim",
      "sport": "Swimming",
      "adult": false,
@@ -314,6 +327,7 @@
     {
      "id": "148555",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c11960be-8e12-47dd-8d5f-7e4f2574919f&occurrenceDate=20261228",
      "name": "Pickleball (Family)",
      "time": "06:00 pm - 07:45 pm",
      "start": "06:00 PM",
@@ -337,6 +351,7 @@
     {
      "id": "143063",
      "date": "2026-12-28",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=558efb1a-cddd-21cc-a22e-af273bd4899e&occurrenceDate=20261228",
      "name": "MSC - Length Swim",
      "time": "07:00 pm - 08:30 pm",
      "start": "07:00 PM",
@@ -365,6 +380,7 @@
     {
      "id": "143076",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0cb3bb4d-c379-a6c5-e0c1-6d9771f7018c&occurrenceDate=20261229",
      "name": "MSC - Length Swim",
      "time": "06:00 am - 07:25 am",
      "start": "06:00 AM",
@@ -388,6 +404,7 @@
     {
      "id": "143039",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=63ac0c13-9385-b056-54f9-a1a64d58f286&occurrenceDate=20261229",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -411,6 +428,7 @@
     {
      "id": "138052",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b81a9493-27cf-ef1d-2f5c-5a3761c42d77&occurrenceDate=20261229",
      "name": "SCC - Length Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -434,6 +452,7 @@
     {
      "id": "138051",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a1a57507-857a-6293-29cd-0053f8436d16&occurrenceDate=20261229",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -457,6 +476,7 @@
     {
      "id": "143061",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=63998bb9-142b-6475-1545-46986a631c8a&occurrenceDate=20261229",
      "name": "MSC - Play Pool Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -480,6 +500,7 @@
     {
      "id": "143060",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b89547d4-dd96-cdc0-b796-972b22d921f5&occurrenceDate=20261229",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -503,6 +524,7 @@
     {
      "id": "143573",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0e0c45ad-040a-4ba4-b7a9-f9f6087d5493&occurrenceDate=20261229",
      "name": "MSC - Length Swim",
      "time": "12:30 pm - 01:25 pm",
      "start": "12:30 PM",
@@ -526,6 +548,7 @@
     {
      "id": "134358",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b7cfa965-6987-d959-c164-0675a328025a&occurrenceDate=20261229",
      "name": "Badminton (Family)",
      "time": "04:00 pm - 05:30 pm",
      "start": "04:00 PM",
@@ -549,6 +572,7 @@
     {
      "id": "134507",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ac848b15-f2f4-a5a5-25c8-23d742332a5e&occurrenceDate=20261229",
      "name": "Basketball (12 & under with Adult)",
      "time": "04:15 pm - 05:45 pm",
      "start": "04:15 PM",
@@ -572,6 +596,7 @@
     {
      "id": "134519",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=44dccfa1-c335-6182-17c0-ba9c3e5d2ecf&occurrenceDate=20261229",
      "name": "Pickleball (Family)",
      "time": "04:15 pm - 05:45 pm",
      "start": "04:15 PM",
@@ -595,6 +620,7 @@
     {
      "id": "141883",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0824a539-f160-b9f0-a8f4-55f4a350cd67&occurrenceDate=20261229",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -618,6 +644,7 @@
     {
      "id": "146333",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4b6f7e1a-f842-491b-a3c9-2693beb9b398&occurrenceDate=20261229",
      "name": "Basketball (Youth & Adult)",
      "time": "06:00 pm - 07:45 pm",
      "start": "06:00 PM",
@@ -641,6 +668,7 @@
     {
      "id": "148620",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0665a6d9-ffac-b1dc-01f3-08ae93174c8a&occurrenceDate=20261229",
      "name": "MSC - Play Pool Swim",
      "time": "06:00 pm - 06:55 pm",
      "start": "06:00 PM",
@@ -664,6 +692,7 @@
     {
      "id": "143064",
      "date": "2026-12-29",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=fa705902-87fc-c1c1-d6de-5a08acead8f6&occurrenceDate=20261229",
      "name": "MSC - Length Swim",
      "time": "07:00 pm - 08:45 pm",
      "start": "07:00 PM",
@@ -692,6 +721,7 @@
     {
      "id": "134165",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b9772efb-e70b-4b0f-94f3-76c62114c5c9&occurrenceDate=20261230",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -715,6 +745,7 @@
     {
      "id": "148059",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e0c224cb-5131-6391-7085-b3356184673e&occurrenceDate=20261230",
      "name": "SCC - Length Swim",
      "time": "07:00 am - 07:55 am",
      "start": "07:00 AM",
@@ -738,6 +769,7 @@
     {
      "id": "148060",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=28b2e5a1-a4ad-df37-3587-4dd3017c59e2&occurrenceDate=20261230",
      "name": "SCC - Length Swim",
      "time": "08:00 am - 08:55 am",
      "start": "08:00 AM",
@@ -761,6 +793,7 @@
     {
      "id": "138051",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d73bd87f-f2ba-eed4-ae63-7569df54e305&occurrenceDate=20261230",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -784,6 +817,7 @@
     {
      "id": "145951",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bfcd6083-79bd-b7b7-9093-55e50b935bbd&occurrenceDate=20261230",
      "name": "SCC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -807,6 +841,7 @@
     {
      "id": "145952",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=664d2756-f0c2-a2b9-7b0e-3c01c6eb9f88&occurrenceDate=20261230",
      "name": "SCC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -830,6 +865,7 @@
     {
      "id": "134562",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ee261750-4655-4787-8832-baa50f7b3906&occurrenceDate=20261230",
      "name": "Basketball (Youth & Adult)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -853,6 +889,7 @@
     {
      "id": "134350",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f704dc68-d015-4096-98ed-668088211904&occurrenceDate=20261230",
      "name": "Volleyball (12 & under with Adult)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -876,6 +913,7 @@
     {
      "id": "134352",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=12ba0c9f-ac13-4003-97f4-cd47c2c683d0&occurrenceDate=20261230",
      "name": "Volleyball (13-17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -899,6 +937,7 @@
     {
      "id": "146336",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f326f5b2-60d3-4674-a997-496a99d6d052&occurrenceDate=20261230",
      "name": "Basketball (12 & under with Adult)",
      "time": "05:30 pm - 07:00 pm",
      "start": "05:30 PM",
@@ -922,6 +961,7 @@
     {
      "id": "146330",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=41ca6f3d-29ff-4d32-a0cc-c925e67ee4c6&occurrenceDate=20261230",
      "name": "Pickleball (Family)",
      "time": "05:30 pm - 07:00 pm",
      "start": "05:30 PM",
@@ -945,6 +985,7 @@
     {
      "id": "146337",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ce71fc79-a22b-4dd9-b873-dcc9366a36f2&occurrenceDate=20261230",
      "name": "Volleyball (Youth & Adult)",
      "time": "05:30 pm - 07:00 pm",
      "start": "05:30 PM",
@@ -968,6 +1009,7 @@
     {
      "id": "146334",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=92f40ea8-1754-4d84-969d-e6a0d84dabc5&occurrenceDate=20261230",
      "name": "Badminton (Family)",
      "time": "06:00 pm - 07:45 pm",
      "start": "06:00 PM",
@@ -991,6 +1033,7 @@
     {
      "id": "143065",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c23b587d-dd87-d060-9a4b-00b95e218067&occurrenceDate=20261230",
      "name": "MSC - Play Pool Swim",
      "time": "06:00 pm - 06:55 pm",
      "start": "06:00 PM",
@@ -1014,6 +1057,7 @@
     {
      "id": "146170",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=abdc2a92-0d06-132f-56ad-005003116ba0&occurrenceDate=20261230",
      "name": "Table Tennis (Family)",
      "time": "06:00 pm - 07:45 pm",
      "start": "06:00 PM",
@@ -1037,6 +1081,7 @@
     {
      "id": "143066",
      "date": "2026-12-30",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=5984ef7e-ed38-642c-d8a6-346e12f8cad7&occurrenceDate=20261230",
      "name": "MSC - Length Swim",
      "time": "07:00 pm - 08:25 pm",
      "start": "07:00 PM",
@@ -1065,6 +1110,7 @@
     {
      "id": "143076",
      "date": "2026-12-31",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=3812a367-edcc-8f35-dc0c-a0059d55e3e1&occurrenceDate=20261231",
      "name": "MSC - Length Swim",
      "time": "06:00 am - 07:25 am",
      "start": "06:00 AM",
@@ -1088,6 +1134,7 @@
     {
      "id": "143039",
      "date": "2026-12-31",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8f912021-4870-5601-06e8-5bb0a4744330&occurrenceDate=20261231",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -1111,6 +1158,7 @@
     {
      "id": "146314",
      "date": "2026-12-31",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=99828cc0-09a8-4e3d-a287-92079f798820&occurrenceDate=20261231",
      "name": "Volleyball (Youth & Adult)",
      "time": "08:30 am - 10:15 am",
      "start": "08:30 AM",
@@ -1134,6 +1182,7 @@
     {
      "id": "138052",
      "date": "2026-12-31",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ecf8ab21-3ac3-476f-8c6a-eaca1e854815&occurrenceDate=20261231",
      "name": "SCC - Length Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -1157,6 +1206,7 @@
     {
      "id": "138051",
      "date": "2026-12-31",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=20d03b29-7422-4528-af13-12945e979f66&occurrenceDate=20261231",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -1180,6 +1230,7 @@
     {
      "id": "136421",
      "date": "2026-12-31",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=22f6f64c-bed1-45ea-bcdc-445cada311d5&occurrenceDate=20261231",
      "name": "Basketball (Youth & Adult)",
      "time": "10:30 am - 12:00 pm",
      "start": "10:30 AM",
@@ -1208,6 +1259,7 @@
     {
      "id": "134337",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=3e3b81de-2304-400c-b8fd-afee0439ceee&occurrenceDate=20270102",
      "name": "Badminton (Family)",
      "time": "08:30 am - 10:00 am",
      "start": "08:30 AM",
@@ -1231,6 +1283,7 @@
     {
      "id": "145887",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=60c10b47-cd22-4371-bdf5-025d576f5e9b&occurrenceDate=20270102",
      "name": "Badminton (Family)",
      "time": "08:30 am - 10:00 am",
      "start": "08:30 AM",
@@ -1254,6 +1307,7 @@
     {
      "id": "134341",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=62c4004e-c97a-4ba5-ae48-95ecdb318647&occurrenceDate=20270102",
      "name": "Badminton (Family)",
      "time": "09:15 am - 11:00 am",
      "start": "09:15 AM",
@@ -1277,6 +1331,7 @@
     {
      "id": "143858",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4dc9d784-bb43-4f40-b2eb-a5574a8c5817&occurrenceDate=20270102",
      "name": "Table Tennis (Family)",
      "time": "09:30 am - 11:15 am",
      "start": "09:30 AM",
@@ -1300,6 +1355,7 @@
     {
      "id": "134552",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=60ffd8c3-1662-4658-bf3e-12e33a1d94bd&occurrenceDate=20270102",
      "name": "Basketball (12 & under with Adult)",
      "time": "10:30 am - 12:00 pm",
      "start": "10:30 AM",
@@ -1323,6 +1379,7 @@
     {
      "id": "143035",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=88dd853c-716e-4666-9b02-2bbbdc290fb4&occurrenceDate=20270102",
      "name": "MSC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -1346,6 +1403,7 @@
     {
      "id": "143036",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f572a944-a92f-49bf-b82f-452ffff7c6ec&occurrenceDate=20270102",
      "name": "MSC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -1369,6 +1427,7 @@
     {
      "id": "134346",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8d5f674e-a3c0-484a-954d-dd7dfa43a19c&occurrenceDate=20270102",
      "name": "Volleyball (12 & under with Adult)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -1392,6 +1451,7 @@
     {
      "id": "140761",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=998bc185-d287-4589-9c00-b7c6bf69ce70&occurrenceDate=20270102",
      "name": "Volleyball (13-17 years)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -1415,6 +1475,7 @@
     {
      "id": "134540",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=867e5ab4-e92e-432b-9459-e36def4beb5a&occurrenceDate=20270102",
      "name": "Basketball (12 & under with Adult)",
      "time": "12:45 pm - 02:45 pm",
      "start": "12:45 PM",
@@ -1438,6 +1499,7 @@
     {
      "id": "142682",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=84f91836-bf6d-4ffc-932b-0bec9424cec0&occurrenceDate=20270102",
      "name": "Soccer (12 & under with Adult)",
      "time": "12:45 pm - 02:45 pm",
      "start": "12:45 PM",
@@ -1461,6 +1523,7 @@
     {
      "id": "134528",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d6653fcc-b468-4cb9-a9c2-363f8af05759&occurrenceDate=20270102",
      "name": "Badminton (Family)",
      "time": "02:00 pm - 03:30 pm",
      "start": "02:00 PM",
@@ -1484,6 +1547,7 @@
     {
      "id": "134310",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d41711fe-f164-41f2-965c-05a8fa5e7107&occurrenceDate=20270102",
      "name": "Pickleball (Family)",
      "time": "02:15 pm - 04:00 pm",
      "start": "02:15 PM",
@@ -1507,6 +1571,7 @@
     {
      "id": "138048",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=7d1f77e7-4720-49f6-9a32-bde71d1700ef&occurrenceDate=20270102",
      "name": "SCC - Length Swim",
      "time": "02:30 pm - 03:25 pm",
      "start": "02:30 PM",
@@ -1530,6 +1595,7 @@
     {
      "id": "138039",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0e3babec-569d-423c-adbb-c018eecefd6d&occurrenceDate=20270102",
      "name": "SCC - Play Pool Swim",
      "time": "02:30 pm - 03:25 pm",
      "start": "02:30 PM",
@@ -1553,6 +1619,7 @@
     {
      "id": "134598",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=94578e7f-9ea7-4a21-a9de-291943c4ad7c&occurrenceDate=20270102",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:30 pm",
      "start": "03:00 PM",
@@ -1576,6 +1643,7 @@
     {
      "id": "138049",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=13242380-373e-464e-80f6-e0d137d30a98&occurrenceDate=20270102",
      "name": "SCC - Length Swim",
      "time": "03:30 pm - 04:25 pm",
      "start": "03:30 PM",
@@ -1599,6 +1667,7 @@
     {
      "id": "138040",
      "date": "2027-01-02",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=67f60f81-81a5-4234-b619-45fbb8ab429e&occurrenceDate=20270102",
      "name": "SCC - Play Pool Swim",
      "time": "03:30 pm - 04:25 pm",
      "start": "03:30 PM",
@@ -1627,6 +1696,7 @@
     {
      "id": "143020",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=60468fae-ebc4-4ebd-ab8e-f8c04a9c84b7&occurrenceDate=20270103",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -1650,6 +1720,7 @@
     {
      "id": "143034",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=90314c6a-8460-4c5b-9744-86220e988e5d&occurrenceDate=20270103",
      "name": "MSC - Length Swim",
      "time": "08:30 am - 09:25 am",
      "start": "08:30 AM",
@@ -1673,6 +1744,7 @@
     {
      "id": "134341",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=62c4004e-c97a-4ba5-ae48-95ecdb318647&occurrenceDate=20270103",
      "name": "Badminton (Family)",
      "time": "09:15 am - 11:00 am",
      "start": "09:15 AM",
@@ -1696,6 +1768,7 @@
     {
      "id": "143858",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4dc9d784-bb43-4f40-b2eb-a5574a8c5817&occurrenceDate=20270103",
      "name": "Table Tennis (Family)",
      "time": "09:30 am - 11:15 am",
      "start": "09:30 AM",
@@ -1719,6 +1792,7 @@
     {
      "id": "134541",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=55f2f693-4cec-40cb-a54d-48ae9a7ba886&occurrenceDate=20270103",
      "name": "Basketball (12 & under with Adult)",
      "time": "10:30 am - 12:00 pm",
      "start": "10:30 AM",
@@ -1742,6 +1816,7 @@
     {
      "id": "137529",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0727488f-fcaa-435e-b754-82e83f32225d&occurrenceDate=20270103",
      "name": "Volleyball (12 & under with Adult)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -1765,6 +1840,7 @@
     {
      "id": "145889",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c18f34b3-c2d0-4dcf-8f77-b8f9cfe59a27&occurrenceDate=20270103",
      "name": "Basketball (Youth & Adult)",
      "time": "12:15 pm - 02:00 pm",
      "start": "12:15 PM",
@@ -1788,6 +1864,7 @@
     {
      "id": "137532",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=30b97c3e-4604-4649-aa66-41c032794be7&occurrenceDate=20270103",
      "name": "Volleyball (Youth & Adult)",
      "time": "12:15 pm - 01:45 pm",
      "start": "12:15 PM",
@@ -1811,6 +1888,7 @@
     {
      "id": "146945",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=3acb3963-ae47-4703-a5d7-d066b0a57a0a&occurrenceDate=20270103",
      "name": "MLC - Fun Swim",
      "time": "01:15 pm - 02:40 pm",
      "start": "01:15 PM",
@@ -1834,6 +1912,7 @@
     {
      "id": "138041",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b5ac8e5f-afba-4570-afb7-52f51be176b6&occurrenceDate=20270103",
      "name": "SCC - Fun Swim",
      "time": "02:30 pm - 03:55 pm",
      "start": "02:30 PM",
@@ -1857,6 +1936,7 @@
     {
      "id": "138042",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=95be0ecb-4af7-4878-b7dd-b4269c772410&occurrenceDate=20270103",
      "name": "SCC - Fun Swim",
      "time": "04:00 pm - 05:25 pm",
      "start": "04:00 PM",
@@ -1880,6 +1960,7 @@
     {
      "id": "146324",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=3de8de79-6c23-4418-9e9c-8d4341c6fe07&occurrenceDate=20270103",
      "name": "Badminton (Family)",
      "time": "05:15 pm - 07:00 pm",
      "start": "05:15 PM",
@@ -1903,6 +1984,7 @@
     {
      "id": "146329",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=59331506-f4dc-423b-bc05-8d5c24c57e27&occurrenceDate=20270103",
      "name": "Pickleball (Family)",
      "time": "05:15 pm - 07:00 pm",
      "start": "05:15 PM",
@@ -1926,6 +2008,7 @@
     {
      "id": "138043",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=235e9be4-6f39-4c73-890c-8d22f12ffe82&occurrenceDate=20270103",
      "name": "SCC - Male Only Swim",
      "time": "05:45 pm - 06:40 pm",
      "start": "05:45 PM",
@@ -1949,6 +2032,7 @@
     {
      "id": "146952",
      "date": "2027-01-03",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6f17529c-1589-40a5-add8-6848cbf64661&occurrenceDate=20270103",
      "name": "Female Only Swim",
      "time": "06:45 pm - 08:10 pm",
      "start": "06:45 PM",
@@ -1977,6 +2061,7 @@
     {
      "id": "134165",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b9772efb-e70b-4b0f-94f3-76c62114c5c9&occurrenceDate=20270104",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -2000,6 +2085,7 @@
     {
      "id": "146955",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f3fcb21a-3a79-45a6-b24d-2e9a1824c237&occurrenceDate=20270104",
      "name": "MLC - Length Swim",
      "time": "06:30 am - 07:25 am",
      "start": "06:30 AM",
@@ -2023,6 +2109,7 @@
     {
      "id": "146956",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=831df535-1f19-481a-b340-96d324726ae0&occurrenceDate=20270104",
      "name": "MLC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -2046,6 +2133,7 @@
     {
      "id": "143023",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b36e8fd9-2c09-4c39-807c-f50baa7bc342&occurrenceDate=20270104",
      "name": "MSC - Length Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -2069,6 +2157,7 @@
     {
      "id": "143037",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c10efa96-a90d-437f-9876-57763da3f0df&occurrenceDate=20270104",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -2092,6 +2181,7 @@
     {
      "id": "143038",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a6080497-40f3-446d-9a85-9f92f712b40a&occurrenceDate=20270104",
      "name": "MSC - Play Pool Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -2115,6 +2205,7 @@
     {
      "id": "134592",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=72cd231d-35b8-4904-834a-601d1ebd8bba&occurrenceDate=20270104",
      "name": "Basketball (Youth & Adult)",
      "time": "12:00 pm - 02:00 pm",
      "start": "12:00 PM",
@@ -2138,6 +2229,7 @@
     {
      "id": "146957",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd399721-e6c9-4abc-a625-90f51e4373f5&occurrenceDate=20270104",
      "name": "MLC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -2161,6 +2253,7 @@
     {
      "id": "146964",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e55a8458-2725-457d-a7f6-5ba8e9bcae9e&occurrenceDate=20270104",
      "name": "MLC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -2184,6 +2277,7 @@
     {
      "id": "134572",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=96fc67ef-d8bb-4d6e-b334-2265989d7f4e&occurrenceDate=20270104",
      "name": "FREE Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -2207,6 +2301,7 @@
     {
      "id": "134568",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8e41816a-875c-4d7a-b0bb-2bcb288a59ca&occurrenceDate=20270104",
      "name": "Basketball (13 - 17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -2230,6 +2325,7 @@
     {
      "id": "147955",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd04c2c8-2373-4753-a0a9-c8c8c4205669&occurrenceDate=20270104",
      "name": "Volleyball (13-17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -2253,6 +2349,7 @@
     {
      "id": "141883",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=05580cb5-acce-4ab9-bef4-becd76af155f&occurrenceDate=20270104",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -2276,6 +2373,7 @@
     {
      "id": "143063",
      "date": "2027-01-04",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f4967c13-5cd7-434b-ba5b-4001b2cab7a2&occurrenceDate=20270104",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
@@ -2304,6 +2402,7 @@
     {
      "id": "143076",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=00f55087-0b5f-462f-9ddb-e59df451d2ee&occurrenceDate=20270105",
      "name": "MSC - Length Swim",
      "time": "06:00 am - 07:25 am",
      "start": "06:00 AM",
@@ -2327,6 +2426,7 @@
     {
      "id": "134573",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4d1218b5-e5c9-4046-b5d1-a3539d32c849&occurrenceDate=20270105",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -2350,6 +2450,7 @@
     {
      "id": "143039",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=1e8d1d14-ce2e-41f4-b821-5690dd49b7e9&occurrenceDate=20270105",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -2373,6 +2474,7 @@
     {
      "id": "138052",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ecf8ab21-3ac3-476f-8c6a-eaca1e854815&occurrenceDate=20270105",
      "name": "SCC - Length Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -2396,6 +2498,7 @@
     {
      "id": "138051",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=20d03b29-7422-4528-af13-12945e979f66&occurrenceDate=20270105",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -2419,6 +2522,7 @@
     {
      "id": "143061",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d0eca2f6-c0f7-4946-9b0f-53ddd6a59595&occurrenceDate=20270105",
      "name": "MSC - Play Pool Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -2442,6 +2546,7 @@
     {
      "id": "134596",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6e51f9ea-d953-48be-a516-c65bb20af799&occurrenceDate=20270105",
      "name": "Basketball (Youth & Adult)",
      "time": "11:00 am - 02:00 pm",
      "start": "11:00 AM",
@@ -2465,6 +2570,7 @@
     {
      "id": "143060",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8477b885-dc51-4bdb-ad74-46953f213b05&occurrenceDate=20270105",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -2488,6 +2594,7 @@
     {
      "id": "143573",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0e0c45ad-040a-4ba4-b7a9-f9f6087d5493&occurrenceDate=20270105",
      "name": "MSC - Length Swim",
      "time": "12:30 pm - 01:25 pm",
      "start": "12:30 PM",
@@ -2511,6 +2618,7 @@
     {
      "id": "139340",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=1abfcec8-af7b-45f6-b40a-69b251e737bf&occurrenceDate=20270105",
      "name": "Badminton (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -2534,6 +2642,7 @@
     {
      "id": "134571",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=acb24390-ec1f-4cc0-8f39-27b83ddf16d4&occurrenceDate=20270105",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -2557,6 +2666,7 @@
     {
      "id": "134507",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=34ca4e65-5000-4cec-982b-f2a3f3c28df5&occurrenceDate=20270105",
      "name": "Basketball (12 & under with Adult)",
      "time": "04:15 pm - 05:45 pm",
      "start": "04:15 PM",
@@ -2580,6 +2690,7 @@
     {
      "id": "141883",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=05580cb5-acce-4ab9-bef4-becd76af155f&occurrenceDate=20270105",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -2603,6 +2714,7 @@
     {
      "id": "146958",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=db832396-5ae8-40cf-b5e2-5b7b9b2f037b&occurrenceDate=20270105",
      "name": "MLC - Length Swim",
      "time": "07:00 pm - 08:25 pm",
      "start": "07:00 PM",
@@ -2626,6 +2738,7 @@
     {
      "id": "146965",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a1668094-5c40-4fce-8255-dbcbe56ef0dd&occurrenceDate=20270105",
      "name": "MLC - Play Pool Swim w/Slide",
      "time": "07:00 pm - 08:25 pm",
      "start": "07:00 PM",
@@ -2649,6 +2762,7 @@
     {
      "id": "143064",
      "date": "2027-01-05",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f85672cf-58e0-4608-ad1d-6e97e30f8d56&occurrenceDate=20270105",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
@@ -2677,6 +2791,7 @@
     {
      "id": "134165",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b9772efb-e70b-4b0f-94f3-76c62114c5c9&occurrenceDate=20270106",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -2700,6 +2815,7 @@
     {
      "id": "146955",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f3fcb21a-3a79-45a6-b24d-2e9a1824c237&occurrenceDate=20270106",
      "name": "MLC - Length Swim",
      "time": "06:30 am - 07:25 am",
      "start": "06:30 AM",
@@ -2723,6 +2839,7 @@
     {
      "id": "146956",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=831df535-1f19-481a-b340-96d324726ae0&occurrenceDate=20270106",
      "name": "MLC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -2746,6 +2863,7 @@
     {
      "id": "138052",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ecf8ab21-3ac3-476f-8c6a-eaca1e854815&occurrenceDate=20270106",
      "name": "SCC - Length Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -2769,6 +2887,7 @@
     {
      "id": "138051",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=20d03b29-7422-4528-af13-12945e979f66&occurrenceDate=20270106",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -2792,6 +2911,7 @@
     {
      "id": "134592",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=72cd231d-35b8-4904-834a-601d1ebd8bba&occurrenceDate=20270106",
      "name": "Basketball (Youth & Adult)",
      "time": "12:00 pm - 02:00 pm",
      "start": "12:00 PM",
@@ -2815,6 +2935,7 @@
     {
      "id": "146957",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd399721-e6c9-4abc-a625-90f51e4373f5&occurrenceDate=20270106",
      "name": "MLC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -2838,6 +2959,7 @@
     {
      "id": "146964",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e55a8458-2725-457d-a7f6-5ba8e9bcae9e&occurrenceDate=20270106",
      "name": "MLC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -2861,6 +2983,7 @@
     {
      "id": "134570",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=209fdaac-175b-4192-a59d-0392535e0191&occurrenceDate=20270106",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -2884,6 +3007,7 @@
     {
      "id": "134562",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ee261750-4655-4787-8832-baa50f7b3906&occurrenceDate=20270106",
      "name": "Basketball (Youth & Adult)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -2907,6 +3031,7 @@
     {
      "id": "134350",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f704dc68-d015-4096-98ed-668088211904&occurrenceDate=20270106",
      "name": "Volleyball (12 & under with Adult)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -2930,6 +3055,7 @@
     {
      "id": "134352",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=12ba0c9f-ac13-4003-97f4-cd47c2c683d0&occurrenceDate=20270106",
      "name": "Volleyball (13-17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -2953,6 +3079,7 @@
     {
      "id": "143065",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ac024b58-a0a0-42d9-bf97-957082998104&occurrenceDate=20270106",
      "name": "MSC - Play Pool Swim",
      "time": "05:30 pm - 06:25 pm",
      "start": "05:30 PM",
@@ -2976,6 +3103,7 @@
     {
      "id": "146170",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a88c4a7a-37fd-4753-8b8b-1633d5c3a510&occurrenceDate=20270106",
      "name": "Table Tennis (Family)",
      "time": "06:00 pm - 07:45 pm",
      "start": "06:00 PM",
@@ -2999,6 +3127,7 @@
     {
      "id": "143066",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=5764a3ff-710d-4f84-a078-7aad37399d06&occurrenceDate=20270106",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
@@ -3022,6 +3151,7 @@
     {
      "id": "146967",
      "date": "2027-01-06",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=7239477f-3c88-4358-b57b-6cc97204c975&occurrenceDate=20270106",
      "name": "Female Only Swim",
      "time": "08:30 pm - 09:25 pm",
      "start": "08:30 PM",
@@ -3050,6 +3180,7 @@
     {
      "id": "143076",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=00f55087-0b5f-462f-9ddb-e59df451d2ee&occurrenceDate=20270107",
      "name": "MSC - Length Swim",
      "time": "06:00 am - 07:25 am",
      "start": "06:00 AM",
@@ -3073,6 +3204,7 @@
     {
      "id": "134573",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4d1218b5-e5c9-4046-b5d1-a3539d32c849&occurrenceDate=20270107",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -3096,6 +3228,7 @@
     {
      "id": "143039",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=1e8d1d14-ce2e-41f4-b821-5690dd49b7e9&occurrenceDate=20270107",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -3119,6 +3252,7 @@
     {
      "id": "138052",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ecf8ab21-3ac3-476f-8c6a-eaca1e854815&occurrenceDate=20270107",
      "name": "SCC - Length Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -3142,6 +3276,7 @@
     {
      "id": "138051",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=20d03b29-7422-4528-af13-12945e979f66&occurrenceDate=20270107",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -3165,6 +3300,7 @@
     {
      "id": "143061",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d0eca2f6-c0f7-4946-9b0f-53ddd6a59595&occurrenceDate=20270107",
      "name": "MSC - Play Pool Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -3188,6 +3324,7 @@
     {
      "id": "134596",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6e51f9ea-d953-48be-a516-c65bb20af799&occurrenceDate=20270107",
      "name": "Basketball (Youth & Adult)",
      "time": "11:00 am - 02:00 pm",
      "start": "11:00 AM",
@@ -3211,6 +3348,7 @@
     {
      "id": "143060",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8477b885-dc51-4bdb-ad74-46953f213b05&occurrenceDate=20270107",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -3234,6 +3372,7 @@
     {
      "id": "143573",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0e0c45ad-040a-4ba4-b7a9-f9f6087d5493&occurrenceDate=20270107",
      "name": "MSC - Length Swim",
      "time": "12:30 pm - 01:25 pm",
      "start": "12:30 PM",
@@ -3257,6 +3396,7 @@
     {
      "id": "139340",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=1abfcec8-af7b-45f6-b40a-69b251e737bf&occurrenceDate=20270107",
      "name": "Badminton (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -3280,6 +3420,7 @@
     {
      "id": "134571",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=acb24390-ec1f-4cc0-8f39-27b83ddf16d4&occurrenceDate=20270107",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -3303,6 +3444,7 @@
     {
      "id": "147995",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=be802205-db75-4e35-8931-28f61cd66fa7&occurrenceDate=20270107",
      "name": "Badminton (13 - 17 years)",
      "time": "04:00 pm - 05:30 pm",
      "start": "04:00 PM",
@@ -3326,6 +3468,7 @@
     {
      "id": "141883",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=05580cb5-acce-4ab9-bef4-becd76af155f&occurrenceDate=20270107",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -3349,6 +3492,7 @@
     {
      "id": "146959",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=972771b9-34ab-4a26-80e8-24aeaada6213&occurrenceDate=20270107",
      "name": "MLC - Length Swim",
      "time": "06:00 pm - 06:55 pm",
      "start": "06:00 PM",
@@ -3372,6 +3516,7 @@
     {
      "id": "146966",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d59c112c-bda5-4b35-bdb6-6e616719cfee&occurrenceDate=20270107",
      "name": "MLC - Play Pool Swim w/Slide",
      "time": "06:00 pm - 06:55 pm",
      "start": "06:00 PM",
@@ -3395,6 +3540,7 @@
     {
      "id": "146963",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e0e98213-bd69-42b6-9b66-b332e4bc8287&occurrenceDate=20270107",
      "name": "MLC - Fun Swim",
      "time": "07:00 pm - 08:25 pm",
      "start": "07:00 PM",
@@ -3418,6 +3564,7 @@
     {
      "id": "144164",
      "date": "2027-01-07",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=51a893ff-1a3d-478a-bb16-44a063e6a72e&occurrenceDate=20270107",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
@@ -3446,6 +3593,7 @@
     {
      "id": "134165",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b9772efb-e70b-4b0f-94f3-76c62114c5c9&occurrenceDate=20270108",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -3469,6 +3617,7 @@
     {
      "id": "146955",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f3fcb21a-3a79-45a6-b24d-2e9a1824c237&occurrenceDate=20270108",
      "name": "MLC - Length Swim",
      "time": "06:30 am - 07:25 am",
      "start": "06:30 AM",
@@ -3492,6 +3641,7 @@
     {
      "id": "146956",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=831df535-1f19-481a-b340-96d324726ae0&occurrenceDate=20270108",
      "name": "MLC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -3515,6 +3665,7 @@
     {
      "id": "143023",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b36e8fd9-2c09-4c39-807c-f50baa7bc342&occurrenceDate=20270108",
      "name": "MSC - Length Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -3538,6 +3689,7 @@
     {
      "id": "143037",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c10efa96-a90d-437f-9876-57763da3f0df&occurrenceDate=20270108",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -3561,6 +3713,7 @@
     {
      "id": "143038",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a6080497-40f3-446d-9a85-9f92f712b40a&occurrenceDate=20270108",
      "name": "MSC - Play Pool Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -3584,6 +3737,7 @@
     {
      "id": "146957",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd399721-e6c9-4abc-a625-90f51e4373f5&occurrenceDate=20270108",
      "name": "MLC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -3607,6 +3761,7 @@
     {
      "id": "146964",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e55a8458-2725-457d-a7f6-5ba8e9bcae9e&occurrenceDate=20270108",
      "name": "MLC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -3630,6 +3785,7 @@
     {
      "id": "134570",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=209fdaac-175b-4192-a59d-0392535e0191&occurrenceDate=20270108",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -3653,6 +3809,7 @@
     {
      "id": "134547",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6b729c9c-7155-4657-843a-17f54b7bb750&occurrenceDate=20270108",
      "name": "Basketball (12 & under with Adult)",
      "time": "05:00 pm - 06:30 pm",
      "start": "05:00 PM",
@@ -3676,6 +3833,7 @@
     {
      "id": "134566",
      "date": "2027-01-08",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c60a3a04-33a0-4f83-87df-9bde3eaa5e5a&occurrenceDate=20270108",
      "name": "Basketball (13 - 17 years)",
      "time": "06:00 pm - 07:45 pm",
      "start": "06:00 PM",
@@ -3704,6 +3862,7 @@
     {
      "id": "143858",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4dc9d784-bb43-4f40-b2eb-a5574a8c5817&occurrenceDate=20270109",
      "name": "Table Tennis (Family)",
      "time": "09:30 am - 11:15 am",
      "start": "09:30 AM",
@@ -3727,6 +3886,7 @@
     {
      "id": "134552",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=60ffd8c3-1662-4658-bf3e-12e33a1d94bd&occurrenceDate=20270109",
      "name": "Basketball (12 & under with Adult)",
      "time": "10:30 am - 12:00 pm",
      "start": "10:30 AM",
@@ -3750,6 +3910,7 @@
     {
      "id": "134346",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8d5f674e-a3c0-484a-954d-dd7dfa43a19c&occurrenceDate=20270109",
      "name": "Volleyball (12 & under with Adult)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -3773,6 +3934,7 @@
     {
      "id": "140761",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=998bc185-d287-4589-9c00-b7c6bf69ce70&occurrenceDate=20270109",
      "name": "Volleyball (13-17 years)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -3796,6 +3958,7 @@
     {
      "id": "134540",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=867e5ab4-e92e-432b-9459-e36def4beb5a&occurrenceDate=20270109",
      "name": "Basketball (12 & under with Adult)",
      "time": "12:45 pm - 02:45 pm",
      "start": "12:45 PM",
@@ -3819,6 +3982,7 @@
     {
      "id": "142682",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=84f91836-bf6d-4ffc-932b-0bec9424cec0&occurrenceDate=20270109",
      "name": "Soccer (12 & under with Adult)",
      "time": "12:45 pm - 02:45 pm",
      "start": "12:45 PM",
@@ -3842,6 +4006,7 @@
     {
      "id": "146945",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=3acb3963-ae47-4703-a5d7-d066b0a57a0a&occurrenceDate=20270109",
      "name": "MLC - Fun Swim",
      "time": "01:15 pm - 02:40 pm",
      "start": "01:15 PM",
@@ -3865,6 +4030,7 @@
     {
      "id": "138048",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=7d1f77e7-4720-49f6-9a32-bde71d1700ef&occurrenceDate=20270109",
      "name": "SCC - Length Swim",
      "time": "02:30 pm - 03:25 pm",
      "start": "02:30 PM",
@@ -3888,6 +4054,7 @@
     {
      "id": "138039",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0e3babec-569d-423c-adbb-c018eecefd6d&occurrenceDate=20270109",
      "name": "SCC - Play Pool Swim",
      "time": "02:30 pm - 03:25 pm",
      "start": "02:30 PM",
@@ -3911,6 +4078,7 @@
     {
      "id": "134598",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=94578e7f-9ea7-4a21-a9de-291943c4ad7c&occurrenceDate=20270109",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:30 pm",
      "start": "03:00 PM",
@@ -3934,6 +4102,7 @@
     {
      "id": "146947",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8cab0e55-005f-494b-9836-a93beff0e86b&occurrenceDate=20270109",
      "name": "MLC - Length Swim",
      "time": "03:00 pm - 03:55 pm",
      "start": "03:00 PM",
@@ -3957,6 +4126,7 @@
     {
      "id": "146949",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6256982a-d48d-474c-a81d-9d18e7408b8c&occurrenceDate=20270109",
      "name": "MLC - Sensory-Friendly Swim",
      "time": "03:00 pm - 03:55 pm",
      "start": "03:00 PM",
@@ -3980,6 +4150,7 @@
     {
      "id": "138049",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=13242380-373e-464e-80f6-e0d137d30a98&occurrenceDate=20270109",
      "name": "SCC - Length Swim",
      "time": "03:30 pm - 04:25 pm",
      "start": "03:30 PM",
@@ -4003,6 +4174,7 @@
     {
      "id": "138040",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=67f60f81-81a5-4234-b619-45fbb8ab429e&occurrenceDate=20270109",
      "name": "SCC - Play Pool Swim",
      "time": "03:30 pm - 04:25 pm",
      "start": "03:30 PM",
@@ -4026,6 +4198,7 @@
     {
      "id": "146950",
      "date": "2027-01-09",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0c42861d-81a0-41d8-8d68-be9f9d1a5fac&occurrenceDate=20270109",
      "name": "MLC - Fun Swim",
      "time": "06:30 pm - 07:55 pm",
      "start": "06:30 PM",
@@ -4054,6 +4227,7 @@
     {
      "id": "143020",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=60468fae-ebc4-4ebd-ab8e-f8c04a9c84b7&occurrenceDate=20270110",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -4077,6 +4251,7 @@
     {
      "id": "143034",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=90314c6a-8460-4c5b-9744-86220e988e5d&occurrenceDate=20270110",
      "name": "MSC - Length Swim",
      "time": "08:30 am - 09:25 am",
      "start": "08:30 AM",
@@ -4100,6 +4275,7 @@
     {
      "id": "143858",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4dc9d784-bb43-4f40-b2eb-a5574a8c5817&occurrenceDate=20270110",
      "name": "Table Tennis (Family)",
      "time": "09:30 am - 11:15 am",
      "start": "09:30 AM",
@@ -4123,6 +4299,7 @@
     {
      "id": "134541",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=55f2f693-4cec-40cb-a54d-48ae9a7ba886&occurrenceDate=20270110",
      "name": "Basketball (12 & under with Adult)",
      "time": "10:30 am - 12:00 pm",
      "start": "10:30 AM",
@@ -4146,6 +4323,7 @@
     {
      "id": "137529",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0727488f-fcaa-435e-b754-82e83f32225d&occurrenceDate=20270110",
      "name": "Volleyball (12 & under with Adult)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -4169,6 +4347,7 @@
     {
      "id": "137532",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=30b97c3e-4604-4649-aa66-41c032794be7&occurrenceDate=20270110",
      "name": "Volleyball (Youth & Adult)",
      "time": "12:15 pm - 01:45 pm",
      "start": "12:15 PM",
@@ -4192,6 +4371,7 @@
     {
      "id": "146945",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=3acb3963-ae47-4703-a5d7-d066b0a57a0a&occurrenceDate=20270110",
      "name": "MLC - Fun Swim",
      "time": "01:15 pm - 02:40 pm",
      "start": "01:15 PM",
@@ -4215,6 +4395,7 @@
     {
      "id": "138041",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b5ac8e5f-afba-4570-afb7-52f51be176b6&occurrenceDate=20270110",
      "name": "SCC - Fun Swim",
      "time": "02:30 pm - 03:55 pm",
      "start": "02:30 PM",
@@ -4238,6 +4419,7 @@
     {
      "id": "138042",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=95be0ecb-4af7-4878-b7dd-b4269c772410&occurrenceDate=20270110",
      "name": "SCC - Fun Swim",
      "time": "04:00 pm - 05:25 pm",
      "start": "04:00 PM",
@@ -4261,6 +4443,7 @@
     {
      "id": "138043",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=235e9be4-6f39-4c73-890c-8d22f12ffe82&occurrenceDate=20270110",
      "name": "SCC - Male Only Swim",
      "time": "05:45 pm - 06:40 pm",
      "start": "05:45 PM",
@@ -4284,6 +4467,7 @@
     {
      "id": "146952",
      "date": "2027-01-10",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6f17529c-1589-40a5-add8-6848cbf64661&occurrenceDate=20270110",
      "name": "Female Only Swim",
      "time": "06:45 pm - 08:10 pm",
      "start": "06:45 PM",
@@ -4312,6 +4496,7 @@
     {
      "id": "134165",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b9772efb-e70b-4b0f-94f3-76c62114c5c9&occurrenceDate=20270111",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -4335,6 +4520,7 @@
     {
      "id": "146955",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f3fcb21a-3a79-45a6-b24d-2e9a1824c237&occurrenceDate=20270111",
      "name": "MLC - Length Swim",
      "time": "06:30 am - 07:25 am",
      "start": "06:30 AM",
@@ -4358,6 +4544,7 @@
     {
      "id": "146956",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=831df535-1f19-481a-b340-96d324726ae0&occurrenceDate=20270111",
      "name": "MLC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -4381,6 +4568,7 @@
     {
      "id": "143023",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b36e8fd9-2c09-4c39-807c-f50baa7bc342&occurrenceDate=20270111",
      "name": "MSC - Length Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -4404,6 +4592,7 @@
     {
      "id": "143037",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c10efa96-a90d-437f-9876-57763da3f0df&occurrenceDate=20270111",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -4427,6 +4616,7 @@
     {
      "id": "143038",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a6080497-40f3-446d-9a85-9f92f712b40a&occurrenceDate=20270111",
      "name": "MSC - Play Pool Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -4450,6 +4640,7 @@
     {
      "id": "134592",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=72cd231d-35b8-4904-834a-601d1ebd8bba&occurrenceDate=20270111",
      "name": "Basketball (Youth & Adult)",
      "time": "12:00 pm - 02:00 pm",
      "start": "12:00 PM",
@@ -4473,6 +4664,7 @@
     {
      "id": "146957",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd399721-e6c9-4abc-a625-90f51e4373f5&occurrenceDate=20270111",
      "name": "MLC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -4496,6 +4688,7 @@
     {
      "id": "146964",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e55a8458-2725-457d-a7f6-5ba8e9bcae9e&occurrenceDate=20270111",
      "name": "MLC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -4519,6 +4712,7 @@
     {
      "id": "134572",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=96fc67ef-d8bb-4d6e-b334-2265989d7f4e&occurrenceDate=20270111",
      "name": "FREE Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -4542,6 +4736,7 @@
     {
      "id": "134568",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8e41816a-875c-4d7a-b0bb-2bcb288a59ca&occurrenceDate=20270111",
      "name": "Basketball (13 - 17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -4565,6 +4760,7 @@
     {
      "id": "147955",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd04c2c8-2373-4753-a0a9-c8c8c4205669&occurrenceDate=20270111",
      "name": "Volleyball (13-17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -4588,6 +4784,7 @@
     {
      "id": "141883",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=05580cb5-acce-4ab9-bef4-becd76af155f&occurrenceDate=20270111",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -4611,6 +4808,7 @@
     {
      "id": "143063",
      "date": "2027-01-11",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f4967c13-5cd7-434b-ba5b-4001b2cab7a2&occurrenceDate=20270111",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
@@ -4639,6 +4837,7 @@
     {
      "id": "143076",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=00f55087-0b5f-462f-9ddb-e59df451d2ee&occurrenceDate=20270112",
      "name": "MSC - Length Swim",
      "time": "06:00 am - 07:25 am",
      "start": "06:00 AM",
@@ -4662,6 +4861,7 @@
     {
      "id": "134573",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4d1218b5-e5c9-4046-b5d1-a3539d32c849&occurrenceDate=20270112",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -4685,6 +4885,7 @@
     {
      "id": "143039",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=1e8d1d14-ce2e-41f4-b821-5690dd49b7e9&occurrenceDate=20270112",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -4708,6 +4909,7 @@
     {
      "id": "138052",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ecf8ab21-3ac3-476f-8c6a-eaca1e854815&occurrenceDate=20270112",
      "name": "SCC - Length Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -4731,6 +4933,7 @@
     {
      "id": "138051",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=20d03b29-7422-4528-af13-12945e979f66&occurrenceDate=20270112",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -4754,6 +4957,7 @@
     {
      "id": "143061",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d0eca2f6-c0f7-4946-9b0f-53ddd6a59595&occurrenceDate=20270112",
      "name": "MSC - Play Pool Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -4777,6 +4981,7 @@
     {
      "id": "134596",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6e51f9ea-d953-48be-a516-c65bb20af799&occurrenceDate=20270112",
      "name": "Basketball (Youth & Adult)",
      "time": "11:00 am - 02:00 pm",
      "start": "11:00 AM",
@@ -4800,6 +5005,7 @@
     {
      "id": "143060",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8477b885-dc51-4bdb-ad74-46953f213b05&occurrenceDate=20270112",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -4823,6 +5029,7 @@
     {
      "id": "143573",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0e0c45ad-040a-4ba4-b7a9-f9f6087d5493&occurrenceDate=20270112",
      "name": "MSC - Length Swim",
      "time": "12:30 pm - 01:25 pm",
      "start": "12:30 PM",
@@ -4846,6 +5053,7 @@
     {
      "id": "139340",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=1abfcec8-af7b-45f6-b40a-69b251e737bf&occurrenceDate=20270112",
      "name": "Badminton (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -4869,6 +5077,7 @@
     {
      "id": "134571",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=acb24390-ec1f-4cc0-8f39-27b83ddf16d4&occurrenceDate=20270112",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -4892,6 +5101,7 @@
     {
      "id": "134507",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=34ca4e65-5000-4cec-982b-f2a3f3c28df5&occurrenceDate=20270112",
      "name": "Basketball (12 & under with Adult)",
      "time": "04:15 pm - 05:45 pm",
      "start": "04:15 PM",
@@ -4915,6 +5125,7 @@
     {
      "id": "141883",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=05580cb5-acce-4ab9-bef4-becd76af155f&occurrenceDate=20270112",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -4938,6 +5149,7 @@
     {
      "id": "146958",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=db832396-5ae8-40cf-b5e2-5b7b9b2f037b&occurrenceDate=20270112",
      "name": "MLC - Length Swim",
      "time": "07:00 pm - 08:25 pm",
      "start": "07:00 PM",
@@ -4961,6 +5173,7 @@
     {
      "id": "146965",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a1668094-5c40-4fce-8255-dbcbe56ef0dd&occurrenceDate=20270112",
      "name": "MLC - Play Pool Swim w/Slide",
      "time": "07:00 pm - 08:25 pm",
      "start": "07:00 PM",
@@ -4984,6 +5197,7 @@
     {
      "id": "143064",
      "date": "2027-01-12",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f85672cf-58e0-4608-ad1d-6e97e30f8d56&occurrenceDate=20270112",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
@@ -5012,6 +5226,7 @@
     {
      "id": "134165",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b9772efb-e70b-4b0f-94f3-76c62114c5c9&occurrenceDate=20270113",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -5035,6 +5250,7 @@
     {
      "id": "146955",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f3fcb21a-3a79-45a6-b24d-2e9a1824c237&occurrenceDate=20270113",
      "name": "MLC - Length Swim",
      "time": "06:30 am - 07:25 am",
      "start": "06:30 AM",
@@ -5058,6 +5274,7 @@
     {
      "id": "146956",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=831df535-1f19-481a-b340-96d324726ae0&occurrenceDate=20270113",
      "name": "MLC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -5081,6 +5298,7 @@
     {
      "id": "138052",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ecf8ab21-3ac3-476f-8c6a-eaca1e854815&occurrenceDate=20270113",
      "name": "SCC - Length Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -5104,6 +5322,7 @@
     {
      "id": "138051",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=20d03b29-7422-4528-af13-12945e979f66&occurrenceDate=20270113",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -5127,6 +5346,7 @@
     {
      "id": "134592",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=72cd231d-35b8-4904-834a-601d1ebd8bba&occurrenceDate=20270113",
      "name": "Basketball (Youth & Adult)",
      "time": "12:00 pm - 02:00 pm",
      "start": "12:00 PM",
@@ -5150,6 +5370,7 @@
     {
      "id": "146957",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd399721-e6c9-4abc-a625-90f51e4373f5&occurrenceDate=20270113",
      "name": "MLC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -5173,6 +5394,7 @@
     {
      "id": "146964",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e55a8458-2725-457d-a7f6-5ba8e9bcae9e&occurrenceDate=20270113",
      "name": "MLC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -5196,6 +5418,7 @@
     {
      "id": "134570",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=209fdaac-175b-4192-a59d-0392535e0191&occurrenceDate=20270113",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -5219,6 +5442,7 @@
     {
      "id": "134562",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ee261750-4655-4787-8832-baa50f7b3906&occurrenceDate=20270113",
      "name": "Basketball (Youth & Adult)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -5242,6 +5466,7 @@
     {
      "id": "134350",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f704dc68-d015-4096-98ed-668088211904&occurrenceDate=20270113",
      "name": "Volleyball (12 & under with Adult)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -5265,6 +5490,7 @@
     {
      "id": "134352",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=12ba0c9f-ac13-4003-97f4-cd47c2c683d0&occurrenceDate=20270113",
      "name": "Volleyball (13-17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -5288,6 +5514,7 @@
     {
      "id": "143065",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ac024b58-a0a0-42d9-bf97-957082998104&occurrenceDate=20270113",
      "name": "MSC - Play Pool Swim",
      "time": "05:30 pm - 06:25 pm",
      "start": "05:30 PM",
@@ -5311,6 +5538,7 @@
     {
      "id": "146170",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a88c4a7a-37fd-4753-8b8b-1633d5c3a510&occurrenceDate=20270113",
      "name": "Table Tennis (Family)",
      "time": "06:00 pm - 07:45 pm",
      "start": "06:00 PM",
@@ -5334,6 +5562,7 @@
     {
      "id": "143066",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=5764a3ff-710d-4f84-a078-7aad37399d06&occurrenceDate=20270113",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
@@ -5357,6 +5586,7 @@
     {
      "id": "146967",
      "date": "2027-01-13",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=7239477f-3c88-4358-b57b-6cc97204c975&occurrenceDate=20270113",
      "name": "Female Only Swim",
      "time": "08:30 pm - 09:25 pm",
      "start": "08:30 PM",
@@ -5385,6 +5615,7 @@
     {
      "id": "143076",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=00f55087-0b5f-462f-9ddb-e59df451d2ee&occurrenceDate=20270114",
      "name": "MSC - Length Swim",
      "time": "06:00 am - 07:25 am",
      "start": "06:00 AM",
@@ -5408,6 +5639,7 @@
     {
      "id": "134573",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4d1218b5-e5c9-4046-b5d1-a3539d32c849&occurrenceDate=20270114",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -5431,6 +5663,7 @@
     {
      "id": "143039",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=1e8d1d14-ce2e-41f4-b821-5690dd49b7e9&occurrenceDate=20270114",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -5454,6 +5687,7 @@
     {
      "id": "138052",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=ecf8ab21-3ac3-476f-8c6a-eaca1e854815&occurrenceDate=20270114",
      "name": "SCC - Length Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -5477,6 +5711,7 @@
     {
      "id": "138051",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=20d03b29-7422-4528-af13-12945e979f66&occurrenceDate=20270114",
      "name": "SCC - Play Pool Swim",
      "time": "09:30 am - 10:55 am",
      "start": "09:30 AM",
@@ -5500,6 +5735,7 @@
     {
      "id": "143061",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d0eca2f6-c0f7-4946-9b0f-53ddd6a59595&occurrenceDate=20270114",
      "name": "MSC - Play Pool Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -5523,6 +5759,7 @@
     {
      "id": "134596",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6e51f9ea-d953-48be-a516-c65bb20af799&occurrenceDate=20270114",
      "name": "Basketball (Youth & Adult)",
      "time": "11:00 am - 02:00 pm",
      "start": "11:00 AM",
@@ -5546,6 +5783,7 @@
     {
      "id": "143060",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8477b885-dc51-4bdb-ad74-46953f213b05&occurrenceDate=20270114",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -5569,6 +5807,7 @@
     {
      "id": "143573",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0e0c45ad-040a-4ba4-b7a9-f9f6087d5493&occurrenceDate=20270114",
      "name": "MSC - Length Swim",
      "time": "12:30 pm - 01:25 pm",
      "start": "12:30 PM",
@@ -5592,6 +5831,7 @@
     {
      "id": "139340",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=1abfcec8-af7b-45f6-b40a-69b251e737bf&occurrenceDate=20270114",
      "name": "Badminton (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -5615,6 +5855,7 @@
     {
      "id": "134571",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=acb24390-ec1f-4cc0-8f39-27b83ddf16d4&occurrenceDate=20270114",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -5638,6 +5879,7 @@
     {
      "id": "147995",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=be802205-db75-4e35-8931-28f61cd66fa7&occurrenceDate=20270114",
      "name": "Badminton (13 - 17 years)",
      "time": "04:00 pm - 05:30 pm",
      "start": "04:00 PM",
@@ -5661,6 +5903,7 @@
     {
      "id": "141883",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=05580cb5-acce-4ab9-bef4-becd76af155f&occurrenceDate=20270114",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -5684,6 +5927,7 @@
     {
      "id": "146959",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=972771b9-34ab-4a26-80e8-24aeaada6213&occurrenceDate=20270114",
      "name": "MLC - Length Swim",
      "time": "06:00 pm - 06:55 pm",
      "start": "06:00 PM",
@@ -5707,6 +5951,7 @@
     {
      "id": "146966",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=d59c112c-bda5-4b35-bdb6-6e616719cfee&occurrenceDate=20270114",
      "name": "MLC - Play Pool Swim w/Slide",
      "time": "06:00 pm - 06:55 pm",
      "start": "06:00 PM",
@@ -5730,6 +5975,7 @@
     {
      "id": "146963",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e0e98213-bd69-42b6-9b66-b332e4bc8287&occurrenceDate=20270114",
      "name": "MLC - Fun Swim",
      "time": "07:00 pm - 08:25 pm",
      "start": "07:00 PM",
@@ -5753,6 +5999,7 @@
     {
      "id": "144164",
      "date": "2027-01-14",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=51a893ff-1a3d-478a-bb16-44a063e6a72e&occurrenceDate=20270114",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
@@ -5781,6 +6028,7 @@
     {
      "id": "134165",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b9772efb-e70b-4b0f-94f3-76c62114c5c9&occurrenceDate=20270115",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -5804,6 +6052,7 @@
     {
      "id": "146955",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f3fcb21a-3a79-45a6-b24d-2e9a1824c237&occurrenceDate=20270115",
      "name": "MLC - Length Swim",
      "time": "06:30 am - 07:25 am",
      "start": "06:30 AM",
@@ -5827,6 +6076,7 @@
     {
      "id": "146956",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=831df535-1f19-481a-b340-96d324726ae0&occurrenceDate=20270115",
      "name": "MLC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -5850,6 +6100,7 @@
     {
      "id": "143023",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b36e8fd9-2c09-4c39-807c-f50baa7bc342&occurrenceDate=20270115",
      "name": "MSC - Length Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -5873,6 +6124,7 @@
     {
      "id": "143037",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c10efa96-a90d-437f-9876-57763da3f0df&occurrenceDate=20270115",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -5896,6 +6148,7 @@
     {
      "id": "143038",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a6080497-40f3-446d-9a85-9f92f712b40a&occurrenceDate=20270115",
      "name": "MSC - Play Pool Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -5919,6 +6172,7 @@
     {
      "id": "146957",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd399721-e6c9-4abc-a625-90f51e4373f5&occurrenceDate=20270115",
      "name": "MLC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -5942,6 +6196,7 @@
     {
      "id": "146964",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e55a8458-2725-457d-a7f6-5ba8e9bcae9e&occurrenceDate=20270115",
      "name": "MLC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -5965,6 +6220,7 @@
     {
      "id": "134570",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=209fdaac-175b-4192-a59d-0392535e0191&occurrenceDate=20270115",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -5988,6 +6244,7 @@
     {
      "id": "134547",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6b729c9c-7155-4657-843a-17f54b7bb750&occurrenceDate=20270115",
      "name": "Basketball (12 & under with Adult)",
      "time": "05:00 pm - 06:30 pm",
      "start": "05:00 PM",
@@ -6011,6 +6268,7 @@
     {
      "id": "134566",
      "date": "2027-01-15",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c60a3a04-33a0-4f83-87df-9bde3eaa5e5a&occurrenceDate=20270115",
      "name": "Basketball (13 - 17 years)",
      "time": "06:00 pm - 07:45 pm",
      "start": "06:00 PM",
@@ -6039,6 +6297,7 @@
     {
      "id": "143858",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4dc9d784-bb43-4f40-b2eb-a5574a8c5817&occurrenceDate=20270116",
      "name": "Table Tennis (Family)",
      "time": "09:30 am - 11:15 am",
      "start": "09:30 AM",
@@ -6062,6 +6321,7 @@
     {
      "id": "134552",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=60ffd8c3-1662-4658-bf3e-12e33a1d94bd&occurrenceDate=20270116",
      "name": "Basketball (12 & under with Adult)",
      "time": "10:30 am - 12:00 pm",
      "start": "10:30 AM",
@@ -6085,6 +6345,7 @@
     {
      "id": "143035",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=88dd853c-716e-4666-9b02-2bbbdc290fb4&occurrenceDate=20270116",
      "name": "MSC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -6108,6 +6369,7 @@
     {
      "id": "143036",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f572a944-a92f-49bf-b82f-452ffff7c6ec&occurrenceDate=20270116",
      "name": "MSC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -6131,6 +6393,7 @@
     {
      "id": "134346",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8d5f674e-a3c0-484a-954d-dd7dfa43a19c&occurrenceDate=20270116",
      "name": "Volleyball (12 & under with Adult)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -6154,6 +6417,7 @@
     {
      "id": "140761",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=998bc185-d287-4589-9c00-b7c6bf69ce70&occurrenceDate=20270116",
      "name": "Volleyball (13-17 years)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -6177,6 +6441,7 @@
     {
      "id": "134540",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=867e5ab4-e92e-432b-9459-e36def4beb5a&occurrenceDate=20270116",
      "name": "Basketball (12 & under with Adult)",
      "time": "12:45 pm - 02:45 pm",
      "start": "12:45 PM",
@@ -6200,6 +6465,7 @@
     {
      "id": "142682",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=84f91836-bf6d-4ffc-932b-0bec9424cec0&occurrenceDate=20270116",
      "name": "Soccer (12 & under with Adult)",
      "time": "12:45 pm - 02:45 pm",
      "start": "12:45 PM",
@@ -6223,6 +6489,7 @@
     {
      "id": "146945",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=3acb3963-ae47-4703-a5d7-d066b0a57a0a&occurrenceDate=20270116",
      "name": "MLC - Fun Swim",
      "time": "01:15 pm - 02:40 pm",
      "start": "01:15 PM",
@@ -6246,6 +6513,7 @@
     {
      "id": "138048",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=7d1f77e7-4720-49f6-9a32-bde71d1700ef&occurrenceDate=20270116",
      "name": "SCC - Length Swim",
      "time": "02:30 pm - 03:25 pm",
      "start": "02:30 PM",
@@ -6269,6 +6537,7 @@
     {
      "id": "138039",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0e3babec-569d-423c-adbb-c018eecefd6d&occurrenceDate=20270116",
      "name": "SCC - Play Pool Swim",
      "time": "02:30 pm - 03:25 pm",
      "start": "02:30 PM",
@@ -6292,6 +6561,7 @@
     {
      "id": "134598",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=94578e7f-9ea7-4a21-a9de-291943c4ad7c&occurrenceDate=20270116",
      "name": "Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:30 pm",
      "start": "03:00 PM",
@@ -6315,6 +6585,7 @@
     {
      "id": "146947",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8cab0e55-005f-494b-9836-a93beff0e86b&occurrenceDate=20270116",
      "name": "MLC - Length Swim",
      "time": "03:00 pm - 03:55 pm",
      "start": "03:00 PM",
@@ -6338,6 +6609,7 @@
     {
      "id": "146949",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6256982a-d48d-474c-a81d-9d18e7408b8c&occurrenceDate=20270116",
      "name": "MLC - Sensory-Friendly Swim",
      "time": "03:00 pm - 03:55 pm",
      "start": "03:00 PM",
@@ -6361,6 +6633,7 @@
     {
      "id": "138049",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=13242380-373e-464e-80f6-e0d137d30a98&occurrenceDate=20270116",
      "name": "SCC - Length Swim",
      "time": "03:30 pm - 04:25 pm",
      "start": "03:30 PM",
@@ -6384,6 +6657,7 @@
     {
      "id": "138040",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=67f60f81-81a5-4234-b619-45fbb8ab429e&occurrenceDate=20270116",
      "name": "SCC - Play Pool Swim",
      "time": "03:30 pm - 04:25 pm",
      "start": "03:30 PM",
@@ -6407,6 +6681,7 @@
     {
      "id": "146950",
      "date": "2027-01-16",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0c42861d-81a0-41d8-8d68-be9f9d1a5fac&occurrenceDate=20270116",
      "name": "MLC - Fun Swim",
      "time": "06:30 pm - 07:55 pm",
      "start": "06:30 PM",
@@ -6435,6 +6710,7 @@
     {
      "id": "143020",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=60468fae-ebc4-4ebd-ab8e-f8c04a9c84b7&occurrenceDate=20270117",
      "name": "MSC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -6458,6 +6734,7 @@
     {
      "id": "143034",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=90314c6a-8460-4c5b-9744-86220e988e5d&occurrenceDate=20270117",
      "name": "MSC - Length Swim",
      "time": "08:30 am - 09:25 am",
      "start": "08:30 AM",
@@ -6481,6 +6758,7 @@
     {
      "id": "143858",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=4dc9d784-bb43-4f40-b2eb-a5574a8c5817&occurrenceDate=20270117",
      "name": "Table Tennis (Family)",
      "time": "09:30 am - 11:15 am",
      "start": "09:30 AM",
@@ -6504,6 +6782,7 @@
     {
      "id": "134541",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=55f2f693-4cec-40cb-a54d-48ae9a7ba886&occurrenceDate=20270117",
      "name": "Basketball (12 & under with Adult)",
      "time": "10:30 am - 12:00 pm",
      "start": "10:30 AM",
@@ -6527,6 +6806,7 @@
     {
      "id": "137529",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=0727488f-fcaa-435e-b754-82e83f32225d&occurrenceDate=20270117",
      "name": "Volleyball (12 & under with Adult)",
      "time": "12:00 pm - 01:30 pm",
      "start": "12:00 PM",
@@ -6550,6 +6830,7 @@
     {
      "id": "137532",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=30b97c3e-4604-4649-aa66-41c032794be7&occurrenceDate=20270117",
      "name": "Volleyball (Youth & Adult)",
      "time": "12:15 pm - 01:45 pm",
      "start": "12:15 PM",
@@ -6573,6 +6854,7 @@
     {
      "id": "146945",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=3acb3963-ae47-4703-a5d7-d066b0a57a0a&occurrenceDate=20270117",
      "name": "MLC - Fun Swim",
      "time": "01:15 pm - 02:40 pm",
      "start": "01:15 PM",
@@ -6596,6 +6878,7 @@
     {
      "id": "138041",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b5ac8e5f-afba-4570-afb7-52f51be176b6&occurrenceDate=20270117",
      "name": "SCC - Fun Swim",
      "time": "02:30 pm - 03:55 pm",
      "start": "02:30 PM",
@@ -6619,6 +6902,7 @@
     {
      "id": "138042",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=95be0ecb-4af7-4878-b7dd-b4269c772410&occurrenceDate=20270117",
      "name": "SCC - Fun Swim",
      "time": "04:00 pm - 05:25 pm",
      "start": "04:00 PM",
@@ -6642,6 +6926,7 @@
     {
      "id": "138043",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=235e9be4-6f39-4c73-890c-8d22f12ffe82&occurrenceDate=20270117",
      "name": "SCC - Male Only Swim",
      "time": "05:45 pm - 06:40 pm",
      "start": "05:45 PM",
@@ -6665,6 +6950,7 @@
     {
      "id": "146952",
      "date": "2027-01-17",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=6f17529c-1589-40a5-add8-6848cbf64661&occurrenceDate=20270117",
      "name": "Female Only Swim",
      "time": "06:45 pm - 08:10 pm",
      "start": "06:45 PM",
@@ -6693,6 +6979,7 @@
     {
      "id": "134165",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b9772efb-e70b-4b0f-94f3-76c62114c5c9&occurrenceDate=20270118",
      "name": "Basketball (Youth & Adult)",
      "time": "06:15 am - 08:00 am",
      "start": "06:15 AM",
@@ -6716,6 +7003,7 @@
     {
      "id": "146955",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f3fcb21a-3a79-45a6-b24d-2e9a1824c237&occurrenceDate=20270118",
      "name": "MLC - Length Swim",
      "time": "06:30 am - 07:25 am",
      "start": "06:30 AM",
@@ -6739,6 +7027,7 @@
     {
      "id": "146956",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=831df535-1f19-481a-b340-96d324726ae0&occurrenceDate=20270118",
      "name": "MLC - Length Swim",
      "time": "07:30 am - 08:25 am",
      "start": "07:30 AM",
@@ -6762,6 +7051,7 @@
     {
      "id": "143023",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=b36e8fd9-2c09-4c39-807c-f50baa7bc342&occurrenceDate=20270118",
      "name": "MSC - Length Swim",
      "time": "10:30 am - 11:25 am",
      "start": "10:30 AM",
@@ -6785,6 +7075,7 @@
     {
      "id": "143037",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=c10efa96-a90d-437f-9876-57763da3f0df&occurrenceDate=20270118",
      "name": "MSC - Length Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -6808,6 +7099,7 @@
     {
      "id": "143038",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=a6080497-40f3-446d-9a85-9f92f712b40a&occurrenceDate=20270118",
      "name": "MSC - Play Pool Swim",
      "time": "11:30 am - 12:25 pm",
      "start": "11:30 AM",
@@ -6831,6 +7123,7 @@
     {
      "id": "134592",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=72cd231d-35b8-4904-834a-601d1ebd8bba&occurrenceDate=20270118",
      "name": "Basketball (Youth & Adult)",
      "time": "12:00 pm - 02:00 pm",
      "start": "12:00 PM",
@@ -6854,6 +7147,7 @@
     {
      "id": "146957",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd399721-e6c9-4abc-a625-90f51e4373f5&occurrenceDate=20270118",
      "name": "MLC - Length Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -6877,6 +7171,7 @@
     {
      "id": "146964",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=e55a8458-2725-457d-a7f6-5ba8e9bcae9e&occurrenceDate=20270118",
      "name": "MLC - Play Pool Swim",
      "time": "12:00 pm - 01:25 pm",
      "start": "12:00 PM",
@@ -6900,6 +7195,7 @@
     {
      "id": "134572",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=96fc67ef-d8bb-4d6e-b334-2265989d7f4e&occurrenceDate=20270118",
      "name": "FREE Basketball (13 - 17 years)",
      "time": "03:00 pm - 04:45 pm",
      "start": "03:00 PM",
@@ -6923,6 +7219,7 @@
     {
      "id": "134568",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=8e41816a-875c-4d7a-b0bb-2bcb288a59ca&occurrenceDate=20270118",
      "name": "Basketball (13 - 17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -6946,6 +7243,7 @@
     {
      "id": "147955",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=bd04c2c8-2373-4753-a0a9-c8c8c4205669&occurrenceDate=20270118",
      "name": "Volleyball (13-17 years)",
      "time": "03:45 pm - 05:15 pm",
      "start": "03:45 PM",
@@ -6969,6 +7267,7 @@
     {
      "id": "141883",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=609b9164-19cb-4055-83e7-cb43fa6cbda9&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=05580cb5-acce-4ab9-bef4-becd76af155f&occurrenceDate=20270118",
      "name": "Table Tennis (Family)",
      "time": "05:00 pm - 06:45 pm",
      "start": "05:00 PM",
@@ -6992,6 +7291,7 @@
     {
      "id": "143063",
      "date": "2027-01-18",
+     "bookUrl": "https://townofmilton.perfectmind.com/23453/Clients/BookMe4LandingPages/Class?calendarId=ee623f9d-91e7-4cdf-a62a-27b7bf50bad0&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&classId=f4967c13-5cd7-434b-ba5b-4001b2cab7a2&occurrenceDate=20270118",
      "name": "MSC - Length Swim",
      "time": "08:15 pm - 09:10 pm",
      "start": "08:15 PM",
