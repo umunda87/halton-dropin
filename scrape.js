@@ -381,7 +381,7 @@ function genderOnly(r) {
    JSON-LD block straight into index.html, between marker comments. The script
    replaces the baked rows on load; crawlers and no-JS visitors keep them.     */
 
-const SITE = 'https://umunda87.github.io/milton-dropin-schedule/';
+const SITE = 'https://umunda87.github.io/halton-dropin/';
 
 // Rebuild a session's booking URL from the envelope's calendar templates. The
 // page does exactly the same thing; keep the two in step.

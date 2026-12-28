@@ -3,7 +3,7 @@
 Drop-in sports and swimming across **Milton, Oakville and Burlington**, filtered to
 the ages that can actually attend, as one page you can bookmark.
 
-**Live page:** https://umunda87.github.io/milton-dropin-schedule/
+**Live page:** https://umunda87.github.io/halton-dropin/
 
 ## Why this exists
 
