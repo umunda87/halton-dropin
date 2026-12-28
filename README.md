@@ -1,30 +1,53 @@
-# Milton kids drop-in schedule
+# Halton kids drop-in schedule
 
-Town of Milton drop-in sports and swimming, filtered to the ages that can actually
-attend, as one page you can bookmark.
+Drop-in sports and swimming across **Milton, Oakville and Burlington**, filtered to
+the ages that can actually attend, as one page you can bookmark.
 
 **Live page:** https://umunda87.github.io/milton-dropin-schedule/
 
 ## Why this exists
 
-The Town's booking system shows one long list across every age group, and the
-availability only loads after JavaScript runs. Working out which sessions a
-10-year-old can join means reading every entry. This page does that filtering once.
+Each municipality's booking system shows one long list across every age group, and
+the availability only loads after JavaScript runs. Working out which sessions a
+10-year-old can join means reading every entry, on three separate sites. This page
+does that filtering once, across all three.
 
 ## How it stays current
 
-`scrape.js` calls the booking system's own data endpoint
-(`BookMe4BookingPagesV2/ClassesV2`) for both the sports and the swimming calendar,
-pulls 21 days ahead, keeps the sessions an 8–13 year old is eligible for, and writes
-`data.json`. A GitHub Actions cron runs it every morning, commits `data.json` if it
-changed, and redeploys the page.
+All three cities run the same PerfectMind booking platform, so one scraper serves
+them all. They differ only in host, org id, widget id and a path segment
+(`Clients` for Milton and Oakville, `Reports` for Burlington); those live in the
+`CITIES` array at the top of `scrape.js`.
 
-The page cannot fetch the booking system directly. That host sends
-`access-control-allow-origin: https://townofmilton.perfectmind.com`, so a browser on
-any other domain is blocked from reading the response. The scrape therefore has to
-happen server-side, which is what the Action is for. The page's **Refresh** button
-re-fetches `data.json` from this site — it picks up a newer build, it does not
-re-scrape the Town.
+`scrape.js` calls each tenant's own data endpoint (`BookMe4BookingPagesV2/ClassesV2`)
+for every calendar, pulls 21 days ahead, keeps the sessions an 8–13 year old is
+eligible for, and writes `data.json`. One city failing does not stop the others; the
+failure is recorded in the file's `problems` array. A GitHub Actions cron runs it
+every morning, commits the generated files if they changed, and redeploys the page.
+
+### Adding another city
+
+Find the city's PerfectMind tenant (most are `<cityname>.perfectmind.com`, often
+prefixed `cityof`/`townof`), open its public BookMe4 widget, click into each drop-in
+calendar and read `calendarId` out of the URL. Add an entry to `CITIES`. No other
+code should need to change.
+
+The page cannot fetch the booking systems directly. Each host sends
+`access-control-allow-origin` naming only itself, so a browser on any other domain is
+blocked from reading the response. The scrape therefore has to happen server-side,
+which is what the Action is for. The page's **Refresh** button re-fetches `data.json`
+from this site — it picks up a newer build, it does not re-scrape the cities.
+
+## Known limitation: uneven age data
+
+Milton publishes an age restriction on nearly every session. Oakville and Burlington
+leave `MinAge`/`MaxAge` empty on most swims, so the age filter has far less to work
+with there and those sessions show as "All ages" — usually correct for a leisure or
+combo swim, but not a guarantee. Because the age fields alone cannot distinguish a
+family swim from adult aquafit, `adultProgram()` excludes the adult fitness and
+therapeutic programs by name (aquafit, water walking, Healing Waters, masters).
+Sessions that name both, such as "Length Swim & Healing Waters", are kept: the lanes
+are still open to everyone.
 
 ## Age handling
 

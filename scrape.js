@@ -2,16 +2,57 @@
 // Pulls Town of Milton drop-in sports + swimming from the PerfectMind BookMe4 API
 // and writes data.json. No browser needed: the page's own XHR endpoint is used.
 
-const ORIGIN = 'https://townofmilton.perfectmind.com';
-const WIDGET = '15f6af07-39c5-473e-b053-96653f77a406';
-const CALENDARS = [
-  { key: 'sports', id: '609b9164-19cb-4055-83e7-cb43fa6cbda9', label: 'Drop-in Sports' },
-  { key: 'swim',   id: 'ee623f9d-91e7-4cdf-a62a-27b7bf50bad0', label: 'Drop-in Swimming' },
+/* Each city is its own PerfectMind tenant. They differ in host, org id, widget
+   and the path segment ("Clients" vs "Reports"), but the API shape is identical,
+   so one pull() serves them all. IDs were read off each city's booking widget. */
+const CITIES = [
+  {
+    key: 'milton', name: 'Milton',
+    origin: 'https://townofmilton.perfectmind.com', org: '23453', path: 'Clients',
+    widget: '15f6af07-39c5-473e-b053-96653f77a406',
+    calendars: [
+      { key: 'sports', id: '609b9164-19cb-4055-83e7-cb43fa6cbda9', label: 'Drop-in Sports' },
+      { key: 'swim',   id: 'ee623f9d-91e7-4cdf-a62a-27b7bf50bad0', label: 'Drop-in Swimming' },
+    ],
+  },
+  {
+    key: 'oakville', name: 'Oakville',
+    origin: 'https://townofoakville.perfectmind.com', org: '24974', path: 'Clients',
+    widget: 'acf798a6-9321-41b7-aa41-92cbb8c1b485',
+    calendars: [
+      { key: 'sports', id: 'a329c8f4-5900-6638-d4a8-2831ac747306', label: 'Sports Drop-in' },
+      { key: 'sports', id: 'cf064103-e96b-45f2-a48b-dd004801c021', label: 'Youth Drop-in' },
+      { key: 'swim',   id: 'be3ea5f4-ef36-101d-d685-729ff55fe6b0', label: 'Recreational Swimming' },
+    ],
+  },
+  {
+    key: 'burlington', name: 'Burlington',
+    origin: 'https://cityofburlington.perfectmind.com', org: '22818', path: 'Reports',
+    widget: 'a5b21c07-15df-4aee-9505-42bd58803cdf',
+    calendars: [
+      { key: 'sports', id: '0a815e84-ce12-4164-877a-e0e09fb3d39a', label: 'Child, Youth and Family' },
+      { key: 'swim',   id: '598fc12b-1445-4708-8de3-4a997690a6a3', label: 'Swimming and Aquatic Fitness' },
+    ],
+  },
 ];
+
+// Flat list of every calendar across every city, so a session can point at its
+// booking template by index instead of repeating the GUIDs 1,400 times.
+const CALENDAR_INDEX = [];
+for (const c of CITIES) {
+  for (const cal of c.calendars) {
+    CALENDAR_INDEX.push({
+      city: c.key, origin: c.origin, org: c.org, path: c.path,
+      widgetId: c.widget, calendarId: cal.id,
+    });
+  }
+}
+const calIndexOf = (cityKey, calendarId) =>
+  CALENDAR_INDEX.findIndex(c => c.city === cityKey && c.calendarId === calendarId);
 
 const DAYS_AHEAD = 21;          // how far forward to pull
 const MAX_PAGES  = 40;          // pagination safety stop
-const UA = 'milton-dropin-schedule/1.0 (static site generator)';
+const UA = 'gta-dropin-schedule/1.0 (static site generator)';
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const ymd = d => d.toISOString().slice(0, 10);
@@ -28,9 +69,9 @@ function absorb(res, jar) {
   }
 }
 
-async function getToken(calendarId, jar) {
-  const url = `${ORIGIN}/23453/Clients/BookMe4BookingPages/Classes`
-    + `?calendarId=${calendarId}&widgetId=${WIDGET}&embed=False`;
+async function getToken(city, calendarId, jar) {
+  const url = `${city.origin}/${city.org}/${city.path}/BookMe4BookingPages/Classes`
+    + `?calendarId=${calendarId}&widgetId=${city.widget}&embed=False`;
   const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept': 'text/html' } });
   if (!res.ok) throw new Error(`token page ${res.status} for ${calendarId}`);
   absorb(res, jar);
@@ -41,10 +82,10 @@ async function getToken(calendarId, jar) {
   return m[1];
 }
 
-function body({ calendarId, token, dateString, after, from, to }) {
+function body({ calendarId, widget, token, dateString, after, from, to }) {
   const p = new URLSearchParams();
   p.set('calendarId', calendarId);
-  p.set('widgetId', WIDGET);
+  p.set('widgetId', widget);
   p.set('page', '0');
   p.set('dateString', dateString);
   const vals = [
@@ -64,9 +105,9 @@ function body({ calendarId, token, dateString, after, from, to }) {
   return p.toString();
 }
 
-async function pull(cal) {
+async function pull(city, cal) {
   const jar = {};
-  const token = await getToken(cal.id, jar);
+  const token = await getToken(city, cal.id, jar);
   const today = new Date();
   const from = ymd(today);
   const to = ymd(new Date(today.getTime() + DAYS_AHEAD * 864e5));
@@ -76,20 +117,20 @@ async function pull(cal) {
   let after = null;
 
   for (let page = 0; page < MAX_PAGES; page++) {
-    const res = await fetch(`${ORIGIN}/23453/Clients/BookMe4BookingPagesV2/ClassesV2`, {
+    const res = await fetch(`${city.origin}/${city.org}/${city.path}/BookMe4BookingPagesV2/ClassesV2`, {
       method: 'POST',
       headers: {
         'User-Agent': UA,
         'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
         'X-Requested-With': 'XMLHttpRequest',
         'Accept': 'application/json, text/javascript, */*; q=0.01',
-        'Referer': `${ORIGIN}/23453/Clients/BookMe4BookingPages/Classes?calendarId=${cal.id}&widgetId=${WIDGET}&embed=False`,
-        'Origin': ORIGIN,
+        'Referer': `${city.origin}/${city.org}/${city.path}/BookMe4BookingPages/Classes?calendarId=${cal.id}&widgetId=${city.widget}&embed=False`,
+        'Origin': city.origin,
         'Cookie': cookieHeader(jar),
       },
-      body: body({ calendarId: cal.id, token, dateString: cursorDate, after, from, to }),
+      body: body({ calendarId: cal.id, widget: city.widget, token, dateString: cursorDate, after, from, to }),
     });
-    if (!res.ok) throw new Error(`${cal.key} page ${page}: HTTP ${res.status}`);
+    if (!res.ok) throw new Error(`${city.key}/${cal.key} page ${page}: HTTP ${res.status}`);
     absorb(res, jar);
 
     const json = await res.json();
@@ -107,8 +148,10 @@ async function pull(cal) {
         fresh++;
         seen.set(k, {
           id: c.CourseIdTrimmed || c.CourseId || '',
+          city: city.key,
+          cityName: city.name,
           eventId: c.EventId || '',
-          calendarId: cal.id,
+          calIndex: calIndexOf(city.key, cal.id),
           date: iso,
           name: (c.EventName || '').trim(),
           start: c.FormattedStartTime || '',
@@ -149,6 +192,10 @@ const SPORTS = [
   [/basketball/i, 'Basketball'], [/volleyball/i, 'Volleyball'], [/badminton/i, 'Badminton'],
   [/pickleball/i, 'Pickleball'], [/table tennis/i, 'Table tennis'], [/soccer/i, 'Soccer'],
   [/floor hockey/i, 'Floor hockey'], [/disc golf/i, 'Disc golf'],
+  // Oakville and Burlington use their own wording for these.
+  [/shinny|stick\s*(?:&|and)\s*puck|hockey/i, 'Hockey'], [/skat/i, 'Skating'],
+  [/open gym|gymnasium|gym time/i, 'Open gym'], [/walking|track/i, 'Indoor walking'],
+  [/climb/i, 'Climbing'], [/dodgeball/i, 'Dodgeball'], [/cricket/i, 'Cricket'],
 ];
 function sportOf(r) {
   if (r.kind === 'swim') return 'Swimming';
@@ -168,6 +215,16 @@ function ageBounds(r) {
   if (/adult leisure|adult only/i.test(n)) min = Math.max(min ?? 0, 18);
   return { min: min ?? null, max: max ?? null };
 }
+// Oakville and Burlington leave MinAge/MaxAge empty on most swims, so the age
+// filter alone cannot tell a family swim from adult aquafit. These are the adult
+// fitness and therapeutic programs that would otherwise slip through untagged.
+const ADULT_PROGRAM = /healing waters|water ?walking|aqua ?fit|water ?fit|aqua ?cise|endurance training|stronger together|masters|arthriti/i;
+const REAL_SWIM     = /length swim|leisure swim|combo swim|fun swim|family swim|public swim|sensory/i;
+function adultProgram(r) {
+  // "Length Swim & Healing Waters" is a shared slot: the lanes are still open.
+  return ADULT_PROGRAM.test(r.name) && !REAL_SWIM.test(r.name);
+}
+
 // Does an 8-13 year old qualify, going by the Town's own age fields plus the name?
 function fitsKid(r, lo = 8, hi = 13) {
   const { min, max } = ageBounds(r);
@@ -181,9 +238,10 @@ function adultPlays(r) {
 }
 // The Town's own naming is inconsistent (en dash vs hyphen, "Pre-Registration"
 // glued on). Normalise the venue prefix and lift the suffixes into their own fields.
-function tidy(name) {
+function tidy(name, cityKey) {
   let n = name.replace(/[–—]/g, '-');          // en/em dash -> hyphen
-  n = n.replace(/^(MSC|MLC|SCC)\s*-?\s*/, '$1 - ');      // consistent venue prefix
+  // Milton prefixes its venue codes inconsistently; the other cities do not.
+  if (cityKey === 'milton') n = n.replace(/^(MSC|MLC|SCC)\s*-?\s*/, '$1 - ');
   n = n.replace(/\s*-?\s*Holiday Addition\s*/i, ' ');
   n = n.replace(/\s*-?\s*Pre-?\s*registration\s+(only|required|recommended)\s*/i, ' ');
   n = n.replace(/\s*-\s*$/, '');
@@ -205,14 +263,18 @@ function genderOnly(r) {
 (async () => {
   const all = [];
   const problems = [];
-  for (const cal of CALENDARS) {
-    try {
-      const rows = await pull(cal);
-      console.error(`${cal.key}: ${rows.length} sessions`);
-      all.push(...rows);
-    } catch (e) {
-      problems.push(`${cal.key}: ${e.message}`);
-      console.error(`${cal.key} FAILED: ${e.message}`);
+  for (const city of CITIES) {
+    for (const cal of city.calendars) {
+      try {
+        const rows = await pull(city, cal);
+        console.error(`${city.key}/${cal.label}: ${rows.length} sessions`);
+        all.push(...rows);
+      } catch (e) {
+        // One city failing must not take the others down with it.
+        problems.push(`${city.name} \u2014 ${cal.label}: ${e.message}`);
+        console.error(`${city.key}/${cal.label} FAILED: ${e.message}`);
+      }
+      await sleep(400);
     }
   }
   if (!all.length) {
@@ -221,21 +283,17 @@ function genderOnly(r) {
   }
 
   const kept = all
-    .filter(r => fitsKid(r))
+    .filter(r => fitsKid(r) && !adultProgram(r))
     // Emit only the fields the page renders: the descriptions are long and unused,
     // and this file is fetched by every visitor.
     .map(r => {
       const b = ageBounds(r);
       return {
-        id: r.id,
+        city: r.city,
         date: r.date,
-        // Deep link straight to this session's booking page, date already selected.
-        bookUrl: r.eventId
-          ? `${ORIGIN}/23453/Clients/BookMe4LandingPages/Class`
-            + `?calendarId=${r.calendarId}&widgetId=${WIDGET}&embed=False`
-            + `&classId=${r.eventId}&occurrenceDate=${r.date.replace(/-/g, '')}`
-          : '',
-        name: tidy(r.name),
+        ev: r.eventId || '',
+        ci: r.calIndex,
+        name: tidy(r.name, r.city),
         time: r.time,
         start: r.start,
         location: r.location,
@@ -250,7 +308,8 @@ function genderOnly(r) {
         holiday: /holiday addition/i.test(r.name),
         ageMin: b.min,
         ageMax: b.max,
-        ageLabel: b.min !== null && b.max !== null ? `${b.min}–${b.max}`
+        ageLabel: (b.min === null || b.min <= 2) && (b.max === null || b.max >= 99) ? 'All ages'
+                : b.min !== null && b.max !== null ? `${b.min}–${b.max}`
                 : b.max !== null ? `${b.max} & under`
                 : b.min !== null ? `${b.min}+`
                 : 'All ages',
@@ -263,6 +322,7 @@ function genderOnly(r) {
     })
     .sort((a, b) => a.date.localeCompare(b.date)
       || toMin(a.start) - toMin(b.start)
+      || a.city.localeCompare(b.city)
       || a.name.localeCompare(b.name));
 
   const byDate = {};
@@ -270,15 +330,30 @@ function genderOnly(r) {
 
   const out = {
     generatedAt: new Date().toISOString(),
-    source: 'Town of Milton PerfectMind booking system',
+    source: 'Municipal PerfectMind booking systems (Milton, Oakville, Burlington)',
     ageBand: '8-13',
-    counts: { pulled: all.length, kept: kept.length, days: Object.keys(byDate).length },
+    cities: CITIES.map(c => ({ key: c.key, name: c.name })),
+    // Booking-link templates: sessions carry only `ci` (an index into this list)
+    // and `ev`, which keeps ~165 bytes per session out of the payload.
+    calendars: CALENDAR_INDEX.map(c => ({
+      city: c.city, base: `${c.origin}/${c.org}/${c.path}/BookMe4LandingPages/Class`,
+      calendarId: c.calendarId, widgetId: c.widgetId,
+    })),
+    counts: {
+      pulled: all.length,
+      kept: kept.length,
+      days: Object.keys(byDate).length,
+      byCity: CITIES.reduce((acc, c) => {
+        acc[c.key] = kept.filter(r => r.city === c.key).length;
+        return acc;
+      }, {}),
+    },
     problems,
     days: Object.keys(byDate).sort().map(d => ({ date: d, sessions: byDate[d] })),
   };
 
   const fs = require('fs');
-  fs.writeFileSync(`${__dirname}/data.json`, JSON.stringify(out, null, 1));
+  fs.writeFileSync(`${__dirname}/data.json`, JSON.stringify(out));
   console.error(`wrote data.json: ${kept.length} kid-eligible of ${all.length} across ${out.counts.days} days`);
 
   writeSite(out);
@@ -291,6 +366,17 @@ function genderOnly(r) {
    replaces the baked rows on load; crawlers and no-JS visitors keep them.     */
 
 const SITE = 'https://umunda87.github.io/milton-dropin-schedule/';
+
+// Rebuild a session's booking URL from the envelope's calendar templates. The
+// page does exactly the same thing; keep the two in step.
+function bookUrlOf(out, s) {
+  const c = out.calendars[s.ci];
+  if (!c || !s.ev) return '';
+  return `${c.base}?calendarId=${c.calendarId}&widgetId=${c.widgetId}&embed=False`
+    + `&classId=${s.ev}&occurrenceDate=${s.date.replace(/-/g, '')}`;
+}
+const cityNameOf = (out, s) =>
+  (out.cities.find(c => c.key === s.city) || {}).name || s.city;
 
 function esc(s) {
   return String(s == null ? '' : s)
@@ -320,13 +406,15 @@ function bakedRows(out, days = 7) {
     for (const s of d.sessions) {
       const bits = [s.adult ? 'adult plays' : '', s.gender, s.note].filter(Boolean).join(' \u00b7 ');
       const state = s.full ? 'Full' : s.closed ? 'Closed' : (s.spots || s.ageLabel);
+      const url = bookUrlOf(out, s);
       parts.push(
         `<li><span class="t">${esc(s.time)}</span>`
         + `<span class="n">${esc(s.name)}`
-        + `<span class="where">${esc(s.location)}${s.facility ? ' \u00b7 ' + esc(s.facility) : ''} \u00b7 ${esc(s.ageLabel)}</span>`
+        + `<span class="where">${esc(cityNameOf(out, s))} \u00b7 ${esc(s.location)}`
+        + `${s.facility ? ' \u00b7 ' + esc(s.facility) : ''} \u00b7 ${esc(s.ageLabel)}</span>`
         + (bits ? `<span class="note">${esc(bits)}</span>` : '')
         + `</span><span class="tag">${esc(state)}</span>`
-        + (s.bookUrl ? `<a class="book" href="${esc(s.bookUrl)}" rel="noopener">Book</a>` : '')
+        + (url ? `<a class="book" href="${esc(url)}" rel="noopener">Book</a>` : '')
         + `</li>`);
     }
     parts.push('</ul></section>');
@@ -340,43 +428,44 @@ function schemaBlock(out) {
     for (const s of d.sessions) {
       const start = isoDateTime(d.date, s.start);
       if (!start || events.length >= 150) continue;
+      const cityName = cityNameOf(out, s);
       events.push({
         '@type': 'SportsEvent',
-        name: `${s.name} \u2014 drop-in, Milton`,
+        name: `${s.name} \u2014 drop-in, ${cityName}`,
         startDate: start,
         eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
         eventStatus: 'https://schema.org/EventScheduled',
         location: {
           '@type': 'Place',
           name: s.location,
-          address: { '@type': 'PostalAddress', addressLocality: 'Milton', addressRegion: 'ON', addressCountry: 'CA' },
+          address: { '@type': 'PostalAddress', addressLocality: cityName, addressRegion: 'ON', addressCountry: 'CA' },
         },
-        organizer: { '@type': 'Organization', name: 'Town of Milton', url: 'https://www.milton.ca/' },
+        organizer: { '@type': 'Organization', name: `${cityName} Parks and Recreation` },
         isAccessibleForFree: !!s.free,
-        url: s.bookUrl || SITE,
+        url: bookUrlOf(out, s) || SITE,
       });
     }
   }
   const faq = [
-    ['What drop-in sports can kids do in Milton?',
-     'The Town of Milton runs drop-in basketball, volleyball, badminton, table tennis, pickleball and indoor soccer, plus drop-in swimming at three pools. Sessions are split into 12 & under with an adult, 13-17 years, Family and 18+.'],
-    ['Do I have to register in advance for Milton drop-in programs?',
-     'Pre-registration is recommended for everything and required for a few sessions. Popular slots fill, so booking ahead is safer than showing up.'],
-    ['How much does drop-in cost in Milton?',
-     'Fees range from free to about $6.53 depending on age and Milton residency. Youth 13-17 sessions cost less and drop-in swims are about $5.71.'],
-    ['Can a parent drop their child off at a Milton drop-in session?',
-     'Only for the 13-17 sessions. Every 12 & under and Family session requires an adult to register and actively play alongside the child.'],
+    ['What drop-in sports can kids do in Milton, Oakville and Burlington?',
+     'All three municipalities run drop-in basketball, volleyball, badminton, table tennis, pickleball and indoor soccer, plus drop-in swimming. Sessions are split by age, typically 12 and under with an adult, 13-17 years, Family and 18+.'],
+    ['Do I have to register in advance for a drop-in program?',
+     'Pre-registration is recommended everywhere and required for some sessions. Milton and Burlington open booking about seven days ahead; Oakville residents can book up to eight days ahead. Popular slots fill, so booking ahead is safer than showing up.'],
+    ['How much does drop-in cost?',
+     'Fees vary by municipality, age and residency, and some sessions are free. Milton drop-ins run up to about $6.53 and Oakville charges about $4.31 plus tax for non-members. Check the booking page for the exact fee.'],
+    ['Can a parent drop their child off at a drop-in session?',
+     'Usually only for the 13-17 sessions. Any session labelled for 12 and under or Family requires an adult to register and actively play alongside the child.'],
   ];
   const graph = [
     { '@type': 'WebSite', '@id': SITE + '#site', url: SITE,
-      name: 'Milton Drop-In Sports & Swim Schedule for Kids',
-      description: "Town of Milton drop-in sports and swimming filtered by a child's age, with live spot counts and direct booking links.",
+      name: 'Halton Drop-In Sports & Swim Schedule for Kids',
+      description: "Drop-in sports and swimming in Milton, Oakville and Burlington, filtered by a child's age, with live spot counts and direct booking links.",
       inLanguage: 'en-CA' },
     { '@type': 'FAQPage', '@id': SITE + '#faq',
       mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q,
         acceptedAnswer: { '@type': 'Answer', text: a } })) },
     { '@type': 'ItemList', '@id': SITE + '#sessions',
-      name: 'Upcoming Milton drop-in sessions for kids',
+      name: 'Upcoming Halton drop-in sessions for kids',
       numberOfItems: events.length,
       itemListElement: events.map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: e })) },
   ];
