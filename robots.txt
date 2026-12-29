@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://umunda87.github.io/halton-dropin/sitemap.xml
+Sitemap: https://sportsdropin.ca/sitemap.xml
