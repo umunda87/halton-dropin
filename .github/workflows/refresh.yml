@@ -74,7 +74,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
+      url: ${{ steps.pages.outputs.page_url || steps.pages_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -83,5 +83,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # deploy-pages intermittently reports `Found 0 artifact(s)` because the
+      # artifact it was just handed is not visible to the API yet. That failed
+      # the run on 2026-12-29 and again on 2026-12-31, each time leaving the
+      # live site serving stale data until the workflow was re-run by hand.
+      # Swallow the first failure, wait, and try once more.
       - id: pages
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait, then retry the deploy
+        if: steps.pages.outcome == 'failure'
+        run: |
+          echo "First deploy attempt failed; waiting before retrying."
+          sleep 45
+      - id: pages_retry
+        if: steps.pages.outcome == 'failure'
         uses: actions/deploy-pages@v4
